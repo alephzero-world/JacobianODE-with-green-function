@@ -1,3 +1,5 @@
+> 2026-12-07 재검증: [1–200 step 재계산 그래프와 데이터 대조](verified_green/README.md)를 우선 확인하세요. FHN 5% TS-JODE를 추가했고, 과거 7개 지점 그래프는 서로 다른 좌표·출발점·집계 방식으로 계산되어 새 그래프와 수치를 직접 비교할 수 없습니다. 기본 Lorenz-96과 20× 다중 시간척도 Lorenz-96은 서로 다른 데이터입니다. 20× TS-JODE 완료 결과는 확인되지 않았습니다.
+
 # FHN과 Lorenz-96의 seed 42 비교
 
 JODE, sJODE, gJODE, SPIN-ODE Stage 1의 네 모델의 16개 실행과 FHN 0%·기본 Lorenz-96 TS-JODE 실행을 모았다.
