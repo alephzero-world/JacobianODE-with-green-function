@@ -1,0 +1,56 @@
+{
+  "method": "SPIN-ODE v1.0.0 Stage 1",
+  "upstream_commit": "3010e2b991df5ab92091855a2164af0f49b577fb",
+  "upstream_source": "/root/fhn-gpu-main-61677174/code/.spin-ode-v1.0.0",
+  "seed": 42,
+  "widths": [
+    512,
+    512
+  ],
+  "parameters": 265218,
+  "data_file": "fhn_noise_00.npz",
+  "data_sha256": "4051f680e5fd82f5552f8c1c20ebad3773992f768717e157326bf328dbaca7e2",
+  "noise_percent": 0,
+  "dtype": "float64",
+  "device": "cuda:0",
+  "backend": "JAX",
+  "gpu": [
+    "NVIDIA A100-PCIE-40GB, 40960 MiB, 595.91.07"
+  ],
+  "solver": "Kvaerno3",
+  "dt0": 0.0002,
+  "rtol": 1e-06,
+  "atol": 0.001,
+  "loss": "training-range-normalized trajectory MSE",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_updates": 78000,
+  "max_epochs": 1000,
+  "validation_frequency": "end_of_epoch",
+  "plateau_start_epoch": 10,
+  "plateau_patience": 10,
+  "plateau_min_relative_improvement": 0.001,
+  "plateau_monitor": "mean validation clean-state MSE",
+  "plateau_reference": "best qualifying validation MSE since plateau_start_epoch",
+  "scaling": {
+    "yMin": [
+      -2.0290610416520325,
+      -0.7187931905801583
+    ],
+    "yScale": [
+      4.025618502457755,
+      1.5064899727102494
+    ],
+    "ytScale": [
+      0.15725072275225604,
+      0.05884726455899412
+    ]
+  },
+  "arm": "spin_stage1",
+  "max_minutes": 90.0,
+  "checkpoint_every_epochs": 5,
+  "scheduler": {
+    "name": "none"
+  }
+}

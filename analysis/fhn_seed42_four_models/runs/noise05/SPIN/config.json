@@ -1,0 +1,58 @@
+{
+  "method": "SPIN-ODE v1.0.0 Stage 1",
+  "upstream_commit": "3010e2b991df5ab92091855a2164af0f49b577fb",
+  "upstream_source": "/workspace/fhn-spin-lorenz96-60min-20261206/code/.spin-ode-v1.0.0",
+  "seed": 42,
+  "widths": [
+    512,
+    512
+  ],
+  "parameters": 265218,
+  "data_file": "fhn_noise_05.npz",
+  "data_sha256": "69feb12d8c9dab305b9c91426ae20e082f04bfee1c12ffa07b09462245995ee2",
+  "noise_percent": 5,
+  "dtype": "float64",
+  "device": "cuda:0",
+  "backend": "JAX",
+  "gpu": [
+    "NVIDIA A100-PCIE-40GB, 40960 MiB, 595.91.07"
+  ],
+  "solver": "Kvaerno3",
+  "dt0": 0.0002,
+  "rtol": 1e-06,
+  "atol": 0.001,
+  "loss": "training-range-normalized trajectory MSE",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_updates": 250000,
+  "max_epochs": 1000,
+  "validation_frequency": "end_of_epoch",
+  "plateau_start_epoch": 10,
+  "plateau_patience": 50,
+  "plateau_min_relative_improvement": 0.001,
+  "plateau_monitor": "mean validation clean-state MSE",
+  "plateau_reference": "best qualifying validation MSE since plateau_start_epoch",
+  "scaling": {
+    "yMin": [
+      -2.2000290568316547,
+      -0.9006616905728723
+    ],
+    "yScale": [
+      4.368586652418063,
+      1.9073417343565398
+    ],
+    "ytScale": [
+      0.1706479161100806,
+      0.07450553649830233
+    ]
+  },
+  "arm": "spin_stage1",
+  "max_minutes": 60.0,
+  "checkpoint_every_epochs": 100,
+  "fixed_time_budget": true,
+  "plateau_stops_training": false,
+  "scheduler": {
+    "name": "none"
+  }
+}

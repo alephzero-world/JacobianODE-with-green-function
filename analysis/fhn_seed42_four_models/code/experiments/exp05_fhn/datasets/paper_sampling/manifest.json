@@ -1,0 +1,48 @@
+{
+  "sampling_reference": "https://papers.neurips.cc/paper_files/paper/2025/file/49c2ded2a18b0c0150dc1d7b6530943e-Paper-Conference.pdf#page=32",
+  "sampling_relation": "Custom FHN trajectories, not a dataset from the paper. The 12-period duration and 100 samples per characteristic period follow the paper's sampling grid; the paper's D.1 benchmarks are Van der Pol, Lorenz, and Lorenz 96.",
+  "epsilon": 0.01,
+  "a": 0.5,
+  "tau": 2.1333333333333333,
+  "dt": 0.021333333333333333,
+  "t_end": 25.6,
+  "trajectory_shape": [
+    40,
+    1201,
+    2
+  ],
+  "truth_solver": "Radau",
+  "rtol": 1e-09,
+  "atol": 1e-11,
+  "initial_distribution": "Independent N(0, 0.2^2) per coordinate",
+  "data_seed": 20261114,
+  "noise_seed": 20261115,
+  "split_counts": {
+    "train": 26,
+    "val": 6,
+    "test": 8
+  },
+  "window_length": 25,
+  "window_stride": 25,
+  "warmup": 15,
+  "forecast_steps": 10,
+  "windows_per_split": {
+    "train": 1248,
+    "val": 288,
+    "test": 384
+  },
+  "noise_signal_power_train": 2.832070907018322,
+  "noise_policy": "values contain noisy observations in all splits; clean_values contain reference states. The same independent Gaussian draw is scaled across noise levels. Per-coordinate noise SD = fraction * sqrt(training signal power / state dimension).",
+  "files": {
+    "fhn_noise_00.npz": {
+      "noise_percent": 0,
+      "noise_std_per_coordinate": 0.0,
+      "sha256": "4051f680e5fd82f5552f8c1c20ebad3773992f768717e157326bf328dbaca7e2"
+    },
+    "fhn_noise_05.npz": {
+      "noise_percent": 5,
+      "noise_std_per_coordinate": 0.05949864396583256,
+      "sha256": "69feb12d8c9dab305b9c91426ae20e082f04bfee1c12ffa07b09462245995ee2"
+    }
+  }
+}
