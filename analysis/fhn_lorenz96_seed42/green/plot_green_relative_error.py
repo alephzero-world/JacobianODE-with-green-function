@@ -15,12 +15,13 @@ HORIZON = 200
 SUBSTEPS = 32
 STARTS = (100, 500, 900)
 KEY_HORIZONS = (1, 5, 10, 100, 200)
-MODELS = ("JODE", "sJODE", "gJODE", "SPIN Stage 1")
+MODELS = ("JODE", "sJODE", "gJODE", "SPIN Stage 1", "TS-JODE")
 COLORS = {
     "JODE": "#2166ac",
     "sJODE": "#e08214",
     "gJODE": "#1b9e77",
     "SPIN Stage 1": "#b2182b",
+    "TS-JODE": "#762a83",
 }
 
 BENCHMARKS = {
@@ -28,6 +29,7 @@ BENCHMARKS = {
         "dt": 2.1333333333333333 / 100,
         "dim": 2,
         "runs": {
+            "TS-JODE": HERE.parent / "fhn00_ts_jode/runs/TS-JODE/predictions.npz",
             "JODE": ANALYSIS / "fhn_seed42_four_models/runs/noise00/JODE/predictions.npz",
             "sJODE": ANALYSIS / "fhn_seed42_four_models/runs/noise00/sJODE/predictions.npz",
             "gJODE": ANALYSIS / "fhn_seed42_four_models/runs/noise00/gJODE/predictions.npz",
@@ -133,7 +135,7 @@ def main() -> None:
         writer.writerows(rows)
 
     fig, axes = plt.subplots(1, 3, figsize=(15, 4.7), sharey=True, constrained_layout=False)
-    fig.subplots_adjust(left=0.08, right=0.98, top=0.84, bottom=0.22, wspace=0.14)
+    fig.subplots_adjust(left=0.08, right=0.98, top=0.77, bottom=0.20, wspace=0.14)
     for ax, (benchmark, benchmark_curves) in zip(axes, curves.items()):
         horizons = np.arange(1, HORIZON + 1)
         for model in MODELS:
@@ -158,8 +160,8 @@ def main() -> None:
     axes[0].set_ylabel("Pooled Green-response relative error (%)")
     fig.suptitle("Green-response error across forecast horizons", fontsize=15, y=0.98)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.90),
-               ncol=4, frameon=False)
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.91),
+               ncol=5, frameon=False)
     fig.text(0.5, 0.065,
              "Same clean reference paths · 24 origins per benchmark · pooled Frobenius error · 32 substeps per interval",
              ha="center", fontsize=8.5, color="#444444")

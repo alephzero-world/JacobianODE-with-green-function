@@ -1,11 +1,11 @@
 # FHN과 Lorenz-96의 seed 42 비교
 
-JODE, sJODE, gJODE, SPIN-ODE Stage 1의 네 모델을 FHN 0%·5%, 기본 Lorenz-96 12D, 다중 시간척도 Lorenz-96 12D에서 비교한 16개 실행을 모았다.
+JODE, sJODE, gJODE, SPIN-ODE Stage 1의 네 모델의 16개 실행과 FHN 0% TS-JODE 실행을 모았다.
 
 - [FHN 설정, 결과, 원본 파일과 재현 코드](../fhn_seed42_four_models/README.md)
 - [기본 Lorenz-96 설정, 결과와 원본 파일](lorenz96_standard/README.md)
 - [다중 시간척도 Lorenz-96 설정과 보관된 결과](lorenz96_multiscale/README.md)
-- [16개 실행 기본 지표 CSV](basic_metrics.csv) · [1·5·10·20·50·100·200 step Green 상대오차 CSV](green_key_horizons.csv)
+- [17개 실행 기본 지표 CSV](basic_metrics.csv) · [1·5·10·20·50·100·200 step Green 상대오차 CSV](green_key_horizons.csv)
 
 ## 결과 요약
 
@@ -15,8 +15,9 @@ JODE, sJODE, gJODE, SPIN-ODE Stage 1의 네 모델을 FHN 0%·5%, 기본 Lorenz-
 |---|---|---:|---:|---:|---:|
 | FHN 0% | JODE | 0.00191148 | 0.169093 | 49.76% | 86.34% |
 | FHN 0% | sJODE | 0.00188158 | 0.0456597 | 51.15% | **71.29%** |
-| FHN 0% | gJODE | **0.000749576** | 0.0596892 | **46.94%** | 82.38% |
+| FHN 0% | gJODE | **0.000749576** | 0.0596892 | 46.94% | 82.38% |
 | FHN 0% | SPIN | 0.00172228 | **0.00228606** | 61.81% | 227.08% |
+| FHN 0% | TS-JODE | 0.00161142 | 0.203991 | **44.70%** | 81.75% |
 | FHN 5% | JODE | 0.0506677 | 2.16177 | 75.41% | 137.67% |
 | FHN 5% | sJODE | 0.0531477 | 2.0188 | 76.07% | **113.80%** |
 | FHN 5% | gJODE | 0.0476192 | 2.11561 | **75.31%** | 213.92% |
@@ -30,9 +31,11 @@ JODE, sJODE, gJODE, SPIN-ODE Stage 1의 네 모델을 FHN 0%·5%, 기본 Lorenz-
 | Lorenz-96 다중 시간척도 | gJODE | 10.233 | 15.9249 | 97.13% | 51.68% |
 | Lorenz-96 다중 시간척도 | SPIN | **7.0448** | **15.0789** | 97.79% | 49.33% |
 
+FHN 0% TS-JODE는 match-physical 초기화를 적용했다. 기존 sJODE 결과는 초기화 보정 없이 학습했으므로 두 실행의 차이는 시간 스케일과 초기화 보정이 함께 반영된다. TS-JODE는 동일 훈련 궤적에서 반사 DFT로 계산한 시간 대각값 (0.27148, 0.97753)을 사용했다. [TS-JODE 실행 및 분석 자료](fhn00_ts_jode/README.md)
+
 FHN과 기본 Lorenz-96의 Green 상대오차는 물리 좌표에서 24개 시작점의 Frobenius norm을 합쳐 계산했다. 다중 시간척도 Lorenz-96은 공통 훈련 범위로 정규화한 행렬에서 시작점별 상대오차를 구해 평균했다. 관측 간격과 Green 오차의 집계 방식이 다르므로 같은 조건 안에서 모델을 비교한다. 기본 Lorenz-96은 채널별 시간 배율을 추가하지 않은 표준식이다.
 
-15개 실행은 약 60분에 시간 제한으로 종료했다. FHN 0% SPIN은 기존 고정 학습률 run의 seed 42 결과를 재사용했다. 58.37분의 검증 최적 체크포인트를 평가했고, 학습은 66.02분에 plateau로 종료됐다.
+기존 15개 실행과 TS-JODE 실행은 약 60분에 시간 제한으로 종료했다. FHN 0% SPIN은 기존 고정 학습률 run의 seed 42 결과를 재사용했다. 58.37분의 검증 최적 체크포인트를 평가했고, 학습은 66.02분에 plateau로 종료됐다.
 
 ## Green 상대오차 곡선
 

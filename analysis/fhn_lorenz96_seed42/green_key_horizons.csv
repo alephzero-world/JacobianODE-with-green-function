@@ -1,4 +1,4 @@
-benchmark,model,horizon_steps,horizon_time,green_relative_frobenius_error_percent,coordinates,aggregation,origins
+﻿benchmark,model,horizon_steps,horizon_time,green_relative_frobenius_error_percent,coordinates,aggregation,origins
 FHN 0%,JODE,1,0.021333333333333333,12.866572707110912,physical,pooled Frobenius,24
 FHN 0%,JODE,5,0.10666666666666666,4.906777734576482,physical,pooled Frobenius,24
 FHN 0%,JODE,10,0.21333333333333332,86.33602662132368,physical,pooled Frobenius,24
@@ -111,3 +111,10 @@ Lorenz-96 다중 시간척도,SPIN,20,0.02,63.9752,clean training range normaliz
 Lorenz-96 다중 시간척도,SPIN,50,0.05,73.9117,clean training range normalized,mean of per-origin ratios,24
 Lorenz-96 다중 시간척도,SPIN,100,0.1,90.2834,clean training range normalized,mean of per-origin ratios,24
 Lorenz-96 다중 시간척도,SPIN,200,0.2,94.9674,clean training range normalized,mean of per-origin ratios,24
+FHN 0%,TS-JODE,1,0.021333333333333333,10.561755908925305,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,5,0.10666666666666666,4.3314240462339875,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,10,0.21333333333333332,81.75494885544263,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,20,0.42666666666666664,11.855519943710235,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,50,1.0666666666666667,17.37275499430534,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,100,2.1333333333333333,63.74845920231571,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,200,4.266666666666667,76.0326726808981,physical,pooled Frobenius,24
