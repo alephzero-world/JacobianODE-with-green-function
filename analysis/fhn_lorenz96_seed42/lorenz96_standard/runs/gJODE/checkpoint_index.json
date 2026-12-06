@@ -1,0 +1,442 @@
+[
+  {
+    "step": 0,
+    "epoch": 0.0,
+    "elapsed_seconds": 0.0,
+    "val_clean_mse": null,
+    "learning_rate": 0.0001,
+    "file": "step_000000.npz",
+    "tags": [
+      "initial"
+    ]
+  },
+  {
+    "step": 2000,
+    "epoch": 100.0,
+    "elapsed_seconds": 122.42057785298675,
+    "val_clean_mse": 0.015878722891778097,
+    "learning_rate": 3.298208589481794e-05,
+    "file": "step_002000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 4000,
+    "epoch": 200.0,
+    "elapsed_seconds": 235.85485027218238,
+    "val_clean_mse": 0.007868408594865048,
+    "learning_rate": 1.2848731236820415e-05,
+    "file": "step_004000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 5140,
+    "epoch": 257.0,
+    "elapsed_seconds": 299.5593025931157,
+    "val_clean_mse": 0.006725740692047088,
+    "learning_rate": 9.877148922782057e-06,
+    "file": "step_005140.npz",
+    "tags": [
+      "5min_before"
+    ]
+  },
+  {
+    "step": 5160,
+    "epoch": 258.0,
+    "elapsed_seconds": 300.6989772883244,
+    "val_clean_mse": 0.0066653392682465215,
+    "learning_rate": 9.846058950419506e-06,
+    "file": "step_005160.npz",
+    "tags": [
+      "5min_after"
+    ]
+  },
+  {
+    "step": 6000,
+    "epoch": 300.0,
+    "elapsed_seconds": 348.04953684518114,
+    "val_clean_mse": 0.006148825422452169,
+    "learning_rate": 8.84247690122284e-06,
+    "file": "step_006000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 8000,
+    "epoch": 400.0,
+    "elapsed_seconds": 461.60788746830076,
+    "val_clean_mse": 0.005317402548343668,
+    "learning_rate": 7.960653178574587e-06,
+    "file": "step_008000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 10000,
+    "epoch": 500.0,
+    "elapsed_seconds": 574.6212985683233,
+    "val_clean_mse": 0.004645638183200868,
+    "learning_rate": 7.79877443190451e-06,
+    "file": "step_010000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 10440,
+    "epoch": 522.0,
+    "elapsed_seconds": 599.6714497003704,
+    "val_clean_mse": 0.004592116505780098,
+    "learning_rate": 7.777094187598645e-06,
+    "file": "step_010440.npz",
+    "tags": [
+      "10min_before"
+    ]
+  },
+  {
+    "step": 10460,
+    "epoch": 523.0,
+    "elapsed_seconds": 600.8253054879606,
+    "val_clean_mse": 0.004612845739657104,
+    "learning_rate": 7.775813246002405e-06,
+    "file": "step_010460.npz",
+    "tags": [
+      "10min_after"
+    ]
+  },
+  {
+    "step": 12000,
+    "epoch": 600.0,
+    "elapsed_seconds": 687.3436632673256,
+    "val_clean_mse": 0.004276156547869363,
+    "learning_rate": 7.763183675190329e-06,
+    "file": "step_012000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 14000,
+    "epoch": 700.0,
+    "elapsed_seconds": 799.5624571871012,
+    "val_clean_mse": 0.0038870906525188104,
+    "learning_rate": 7.7336107185621e-06,
+    "file": "step_014000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 16000,
+    "epoch": 800.0,
+    "elapsed_seconds": 912.6280823773704,
+    "val_clean_mse": 0.0036512611904821316,
+    "learning_rate": 7.725187818852301e-06,
+    "file": "step_016000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 18000,
+    "epoch": 900.0,
+    "elapsed_seconds": 1025.4181772582233,
+    "val_clean_mse": 0.0033418414405578657,
+    "learning_rate": 7.758218251883306e-06,
+    "file": "step_018000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 20000,
+    "epoch": 1000.0,
+    "elapsed_seconds": 1136.979352149181,
+    "val_clean_mse": 0.0031506248926683944,
+    "learning_rate": 7.730992152250632e-06,
+    "file": "step_020000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 21120,
+    "epoch": 1056.0,
+    "elapsed_seconds": 1199.882208448369,
+    "val_clean_mse": 0.002977612544400709,
+    "learning_rate": 7.700832597261376e-06,
+    "file": "step_021120.npz",
+    "tags": [
+      "20min_before"
+    ]
+  },
+  {
+    "step": 21140,
+    "epoch": 1057.0,
+    "elapsed_seconds": 1200.988150339108,
+    "val_clean_mse": 0.0029842414077437523,
+    "learning_rate": 7.695054918853072e-06,
+    "file": "step_021140.npz",
+    "tags": [
+      "20min_after"
+    ]
+  },
+  {
+    "step": 22000,
+    "epoch": 1100.0,
+    "elapsed_seconds": 1248.10687040817,
+    "val_clean_mse": 0.002926235104214405,
+    "learning_rate": 7.687227462367222e-06,
+    "file": "step_022000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 24000,
+    "epoch": 1200.0,
+    "elapsed_seconds": 1359.576386474073,
+    "val_clean_mse": 0.0027992617399230824,
+    "learning_rate": 7.71027649025259e-06,
+    "file": "step_024000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 26000,
+    "epoch": 1300.0,
+    "elapsed_seconds": 1472.4530759193003,
+    "val_clean_mse": 0.002658968444857777,
+    "learning_rate": 7.7052941494899e-06,
+    "file": "step_026000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 28000,
+    "epoch": 1400.0,
+    "elapsed_seconds": 1585.6443563820794,
+    "val_clean_mse": 0.0025044175442955475,
+    "learning_rate": 7.760399004681382e-06,
+    "file": "step_028000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 30000,
+    "epoch": 1500.0,
+    "elapsed_seconds": 1696.711357058026,
+    "val_clean_mse": 0.002383860602706642,
+    "learning_rate": 7.770055806504886e-06,
+    "file": "step_030000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 32000,
+    "epoch": 1600.0,
+    "elapsed_seconds": 1806.973057274241,
+    "val_clean_mse": 0.002269805018378992,
+    "learning_rate": 7.75906131358645e-06,
+    "file": "step_032000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 34000,
+    "epoch": 1700.0,
+    "elapsed_seconds": 1919.9697751030326,
+    "val_clean_mse": 0.00215310878812376,
+    "learning_rate": 7.697641112606807e-06,
+    "file": "step_034000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 36000,
+    "epoch": 1800.0,
+    "elapsed_seconds": 2032.4736085589975,
+    "val_clean_mse": 0.002090809125996891,
+    "learning_rate": 7.75579650183946e-06,
+    "file": "step_036000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 38000,
+    "epoch": 1900.0,
+    "elapsed_seconds": 2144.3783284360543,
+    "val_clean_mse": 0.001993293305965627,
+    "learning_rate": 7.768194728519318e-06,
+    "file": "step_038000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 40000,
+    "epoch": 2000.0,
+    "elapsed_seconds": 2254.8130004541017,
+    "val_clean_mse": 0.0019240689970518898,
+    "learning_rate": 7.723199488376188e-06,
+    "file": "step_040000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 42000,
+    "epoch": 2100.0,
+    "elapsed_seconds": 2367.528330817353,
+    "val_clean_mse": 0.001849393891322463,
+    "learning_rate": 7.763835259703987e-06,
+    "file": "step_042000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 44000,
+    "epoch": 2200.0,
+    "elapsed_seconds": 2479.3695070599206,
+    "val_clean_mse": 0.0017803798509055985,
+    "learning_rate": 7.781633484244078e-06,
+    "file": "step_044000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 46000,
+    "epoch": 2300.0,
+    "elapsed_seconds": 2589.785244299099,
+    "val_clean_mse": 0.001697477832938661,
+    "learning_rate": 7.742961775890147e-06,
+    "file": "step_046000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 48000,
+    "epoch": 2400.0,
+    "elapsed_seconds": 2700.72299297899,
+    "val_clean_mse": 0.0016506448639675598,
+    "learning_rate": 7.7334718331534e-06,
+    "file": "step_048000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 50000,
+    "epoch": 2500.0,
+    "elapsed_seconds": 2812.183183418121,
+    "val_clean_mse": 0.0015749520438526827,
+    "learning_rate": 7.712912533238858e-06,
+    "file": "step_050000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 52000,
+    "epoch": 2600.0,
+    "elapsed_seconds": 2922.370635053143,
+    "val_clean_mse": 0.0015530730874070765,
+    "learning_rate": 7.798809005055626e-06,
+    "file": "step_052000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 54000,
+    "epoch": 2700.0,
+    "elapsed_seconds": 3035.382087002974,
+    "val_clean_mse": 0.00148358049961462,
+    "learning_rate": 7.733906474547227e-06,
+    "file": "step_054000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 56000,
+    "epoch": 2800.0,
+    "elapsed_seconds": 3146.4943694472313,
+    "val_clean_mse": 0.0014497835378779727,
+    "learning_rate": 7.725556518900231e-06,
+    "file": "step_056000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 58000,
+    "epoch": 2900.0,
+    "elapsed_seconds": 3258.6124278372154,
+    "val_clean_mse": 0.0013969557937609435,
+    "learning_rate": 7.808040515905134e-06,
+    "file": "step_058000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 60000,
+    "epoch": 3000.0,
+    "elapsed_seconds": 3370.374244143255,
+    "val_clean_mse": 0.0013574845303385872,
+    "learning_rate": 7.765177469197281e-06,
+    "file": "step_060000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 62000,
+    "epoch": 3100.0,
+    "elapsed_seconds": 3480.6503066369332,
+    "val_clean_mse": 0.0013305306760461706,
+    "learning_rate": 7.764747176864519e-06,
+    "file": "step_062000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 64000,
+    "epoch": 3200.0,
+    "elapsed_seconds": 3593.2021463280544,
+    "val_clean_mse": 0.0012845224635780698,
+    "learning_rate": 7.771628483346146e-06,
+    "file": "step_064000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 64122,
+    "epoch": 3206.1,
+    "elapsed_seconds": 3600.0503014889546,
+    "val_clean_mse": 0.0012965044947295132,
+    "learning_rate": 7.791718477136893e-06,
+    "file": "step_064122.npz",
+    "tags": [
+      "final"
+    ]
+  }
+]

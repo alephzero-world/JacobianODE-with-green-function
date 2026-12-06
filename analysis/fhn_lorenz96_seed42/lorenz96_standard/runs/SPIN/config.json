@@ -1,0 +1,88 @@
+{
+  "method": "SPIN-ODE v1.0.0 Stage 1",
+  "upstream_commit": "3010e2b991df5ab92091855a2164af0f49b577fb",
+  "upstream_source": "/workspace/fhn-spin-lorenz96-60min-20261206/code/.spin-ode-v1.0.0",
+  "seed": 42,
+  "widths": [
+    512,
+    512
+  ],
+  "parameters": 275468,
+  "data_file": "lorenz96.npz",
+  "data_sha256": "e824a325c3c90bd5b9ac986c6b0f905ad79dc34c142aa598d824d1ecdb88e44c",
+  "noise_percent": 0,
+  "dtype": "float64",
+  "device": "cuda:0",
+  "backend": "JAX",
+  "gpu": [
+    "NVIDIA A100-PCIE-40GB, 40960 MiB, 595.91.07"
+  ],
+  "solver": "Kvaerno3",
+  "dt0": 0.0002,
+  "rtol": 1e-06,
+  "atol": 0.001,
+  "loss": "training-range-normalized trajectory MSE",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 16,
+  "max_updates": 250000,
+  "max_epochs": 1000,
+  "validation_frequency": "end_of_epoch",
+  "plateau_start_epoch": 10,
+  "plateau_patience": 50,
+  "plateau_min_relative_improvement": 0.001,
+  "plateau_monitor": "mean validation clean-state MSE",
+  "plateau_reference": "best qualifying validation MSE since plateau_start_epoch",
+  "scaling": {
+    "yMin": [
+      -8.198119099263636,
+      -9.153894809036917,
+      -8.161509009336589,
+      -8.17691471594179,
+      -9.15566911394582,
+      -8.850528053633084,
+      -9.28517698359581,
+      -9.589491072485439,
+      -8.826979600578174,
+      -8.892979189427077,
+      -8.027352511740323,
+      -9.165967911540312
+    ],
+    "yScale": [
+      21.200966019920255,
+      21.89318866748645,
+      22.193091004414065,
+      22.322213906472182,
+      22.726960738311767,
+      22.10752393936256,
+      22.52396307833309,
+      22.46791868486433,
+      22.149886206917635,
+      22.58500997568137,
+      20.737068783892795,
+      23.055299347139993
+    ],
+    "ytScale": [
+      0.9849615463421284,
+      1.017121056843641,
+      1.03105401958007,
+      1.0370528544048534,
+      1.0558567176340674,
+      1.0270787163495523,
+      1.0464257846808913,
+      1.0438220555676552,
+      1.0290467966963817,
+      1.0492619217868635,
+      0.9634096539183526,
+      1.071110782169212
+    ]
+  },
+  "arm": "spin_stage1",
+  "max_minutes": 60.0,
+  "checkpoint_every_epochs": 100,
+  "fixed_time_budget": true,
+  "plateau_stops_training": false,
+  "scheduler": {
+    "name": "none"
+  }
+}

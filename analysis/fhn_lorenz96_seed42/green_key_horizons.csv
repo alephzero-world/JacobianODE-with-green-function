@@ -1,0 +1,113 @@
+benchmark,model,horizon_steps,horizon_time,green_relative_frobenius_error_percent,coordinates,aggregation,origins
+FHN 0%,JODE,1,0.021333333333333333,12.866572707110912,physical,pooled Frobenius,24
+FHN 0%,JODE,5,0.10666666666666666,4.906777734576482,physical,pooled Frobenius,24
+FHN 0%,JODE,10,0.21333333333333332,86.33602662132368,physical,pooled Frobenius,24
+FHN 0%,JODE,20,0.42666666666666664,19.1966065972031,physical,pooled Frobenius,24
+FHN 0%,JODE,50,1.0666666666666667,10.408533183532546,physical,pooled Frobenius,24
+FHN 0%,JODE,100,2.1333333333333333,72.79379449049848,physical,pooled Frobenius,24
+FHN 0%,JODE,200,4.266666666666667,65.11736897795501,physical,pooled Frobenius,24
+FHN 0%,sJODE,1,0.021333333333333333,13.982567889385622,physical,pooled Frobenius,24
+FHN 0%,sJODE,5,0.10666666666666666,5.7369887491873675,physical,pooled Frobenius,24
+FHN 0%,sJODE,10,0.21333333333333332,71.28912340288699,physical,pooled Frobenius,24
+FHN 0%,sJODE,20,0.42666666666666664,18.046642270022645,physical,pooled Frobenius,24
+FHN 0%,sJODE,50,1.0666666666666667,14.069717783055248,physical,pooled Frobenius,24
+FHN 0%,sJODE,100,2.1333333333333333,99.78968665608224,physical,pooled Frobenius,24
+FHN 0%,sJODE,200,4.266666666666667,87.86999844294714,physical,pooled Frobenius,24
+FHN 0%,gJODE,1,0.021333333333333333,10.185234032738094,physical,pooled Frobenius,24
+FHN 0%,gJODE,5,0.10666666666666666,3.342944530495932,physical,pooled Frobenius,24
+FHN 0%,gJODE,10,0.21333333333333332,82.38132553049007,physical,pooled Frobenius,24
+FHN 0%,gJODE,20,0.42666666666666664,11.633178086735992,physical,pooled Frobenius,24
+FHN 0%,gJODE,50,1.0666666666666667,7.335577227692208,physical,pooled Frobenius,24
+FHN 0%,gJODE,100,2.1333333333333333,51.73644287440808,physical,pooled Frobenius,24
+FHN 0%,gJODE,200,4.266666666666667,55.15547535410515,physical,pooled Frobenius,24
+FHN 0%,SPIN,1,0.021333333333333333,34.37510228904457,physical,pooled Frobenius,24
+FHN 0%,SPIN,5,0.10666666666666666,15.273668487089816,physical,pooled Frobenius,24
+FHN 0%,SPIN,10,0.21333333333333332,227.08495256001308,physical,pooled Frobenius,24
+FHN 0%,SPIN,20,0.42666666666666664,16.683000238694127,physical,pooled Frobenius,24
+FHN 0%,SPIN,50,1.0666666666666667,110.30681327647139,physical,pooled Frobenius,24
+FHN 0%,SPIN,100,2.1333333333333333,346.523230739746,physical,pooled Frobenius,24
+FHN 0%,SPIN,200,4.266666666666667,1312.3212265296274,physical,pooled Frobenius,24
+FHN 5%,JODE,1,0.021333333333333333,42.26877564213211,physical,pooled Frobenius,24
+FHN 5%,JODE,5,0.10666666666666666,38.8157319227347,physical,pooled Frobenius,24
+FHN 5%,JODE,10,0.21333333333333332,137.67106110032938,physical,pooled Frobenius,24
+FHN 5%,JODE,20,0.42666666666666664,148.99392967005863,physical,pooled Frobenius,24
+FHN 5%,JODE,50,1.0666666666666667,73.91058127981533,physical,pooled Frobenius,24
+FHN 5%,JODE,100,2.1333333333333333,263.05090574982194,physical,pooled Frobenius,24
+FHN 5%,JODE,200,4.266666666666667,682.3258715391029,physical,pooled Frobenius,24
+FHN 5%,sJODE,1,0.021333333333333333,43.930840820311786,physical,pooled Frobenius,24
+FHN 5%,sJODE,5,0.10666666666666666,35.93002621098395,physical,pooled Frobenius,24
+FHN 5%,sJODE,10,0.21333333333333332,113.79788142762702,physical,pooled Frobenius,24
+FHN 5%,sJODE,20,0.42666666666666664,105.31485489517557,physical,pooled Frobenius,24
+FHN 5%,sJODE,50,1.0666666666666667,60.65608425715007,physical,pooled Frobenius,24
+FHN 5%,sJODE,100,2.1333333333333333,762.0560039512756,physical,pooled Frobenius,24
+FHN 5%,sJODE,200,4.266666666666667,6509.002682429888,physical,pooled Frobenius,24
+FHN 5%,gJODE,1,0.021333333333333333,43.58198170349968,physical,pooled Frobenius,24
+FHN 5%,gJODE,5,0.10666666666666666,57.78180554772296,physical,pooled Frobenius,24
+FHN 5%,gJODE,10,0.21333333333333332,213.91926268536326,physical,pooled Frobenius,24
+FHN 5%,gJODE,20,0.42666666666666664,262.6284235852925,physical,pooled Frobenius,24
+FHN 5%,gJODE,50,1.0666666666666667,486.6748591171021,physical,pooled Frobenius,24
+FHN 5%,gJODE,100,2.1333333333333333,11819.836450813174,physical,pooled Frobenius,24
+FHN 5%,gJODE,200,4.266666666666667,1432926.438385568,physical,pooled Frobenius,24
+FHN 5%,SPIN,1,0.021333333333333333,45.620641208122606,physical,pooled Frobenius,24
+FHN 5%,SPIN,5,0.10666666666666666,26.410824513512914,physical,pooled Frobenius,24
+FHN 5%,SPIN,10,0.21333333333333332,138.07537250248095,physical,pooled Frobenius,24
+FHN 5%,SPIN,20,0.42666666666666664,74.40072674203218,physical,pooled Frobenius,24
+FHN 5%,SPIN,50,1.0666666666666667,62.50568823947329,physical,pooled Frobenius,24
+FHN 5%,SPIN,100,2.1333333333333333,148.60973774169426,physical,pooled Frobenius,24
+FHN 5%,SPIN,200,4.266666666666667,230.39048022623894,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,1,0.017952179880842408,0.5806208270210053,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,5,0.08976089940421204,2.486990260159585,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,10,0.1795217988084241,3.8161406528995037,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,20,0.3590435976168482,5.55385133627495,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,50,0.8976089940421204,6.892361268047383,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,100,1.7952179880842407,11.983466253454948,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,200,3.5904359761684814,19.903924318896745,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,1,0.017952179880842408,1.668517622112993,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,5,0.08976089940421204,7.00806895589956,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,10,0.1795217988084241,10.64028850008748,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,20,0.3590435976168482,16.319574109639994,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,50,0.8976089940421204,26.413123741440923,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,100,1.7952179880842407,43.71932505665293,physical,pooled Frobenius,24
+Lorenz-96 기본,sJODE,200,3.5904359761684814,36.18421637348153,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,1,0.017952179880842408,0.5261260414618195,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,5,0.08976089940421204,2.2601688117148138,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,10,0.1795217988084241,3.4547789169620713,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,20,0.3590435976168482,4.9750695134877505,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,50,0.8976089940421204,6.230482028090487,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,100,1.7952179880842407,10.835469080259028,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,200,3.5904359761684814,17.85669628341347,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,1,0.017952179880842408,3.485524634337732,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,5,0.08976089940421204,14.763423893972732,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,10,0.1795217988084241,21.18931020300124,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,20,0.3590435976168482,25.476900327771766,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,50,0.8976089940421204,35.22957260259984,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,100,1.7952179880842407,61.0373535790156,physical,pooled Frobenius,24
+Lorenz-96 기본,SPIN,200,3.5904359761684814,122.97942717089677,physical,pooled Frobenius,24
+Lorenz-96 다중 시간척도,JODE,1,0.001,7.865469999999999,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,5,0.005,32.9522,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,10,0.01,50.8594,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,20,0.02,69.41629999999999,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,50,0.05,90.3277,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,100,0.1,98.4022,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,JODE,200,0.2,98.4681,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,1,0.001,4.3355,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,5,0.005,17.678,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,10,0.01,27.6406,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,20,0.02,41.593799999999995,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,50,0.05,72.01769999999999,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,100,0.1,104.223,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,sJODE,200,0.2,201.27100000000002,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,1,0.001,8.10938,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,5,0.005,33.780100000000004,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,10,0.01,51.6826,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,20,0.02,69.9861,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,50,0.05,87.3326,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,100,0.1,97.2849,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,gJODE,200,0.2,97.7978,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,1,0.001,8.11238,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,5,0.005,33.0777,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,10,0.01,49.3309,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,20,0.02,63.9752,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,50,0.05,73.9117,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,100,0.1,90.2834,clean training range normalized,mean of per-origin ratios,24
+Lorenz-96 다중 시간척도,SPIN,200,0.2,94.9674,clean training range normalized,mean of per-origin ratios,24
