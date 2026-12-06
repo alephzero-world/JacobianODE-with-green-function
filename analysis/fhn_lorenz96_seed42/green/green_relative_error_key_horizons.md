@@ -17,3 +17,4 @@
 | Lorenz96 · 12D clean | sJODE | 1.67% | 7.01% | 10.6% | 43.7% | 36.2% |
 | Lorenz96 · 12D clean | gJODE | 0.526% | 2.26% | 3.45% | 10.8% | 17.9% |
 | Lorenz96 · 12D clean | SPIN Stage 1 | 3.49% | 14.8% | 21.2% | 61% | 123% |
+| Lorenz96 · 12D clean | TS-JODE | 0.311% | 1.45% | 2.19% | 8.28% | 7.17% |

@@ -1,0 +1,29 @@
+﻿benchmark,model,step,relative_error_percent
+Lorenz-96 multi-time,JODE,1,7.865469999999999
+Lorenz-96 multi-time,JODE,5,32.9522
+Lorenz-96 multi-time,JODE,10,50.8594
+Lorenz-96 multi-time,JODE,20,69.41629999999999
+Lorenz-96 multi-time,JODE,50,90.3277
+Lorenz-96 multi-time,JODE,100,98.4022
+Lorenz-96 multi-time,JODE,200,98.4681
+Lorenz-96 multi-time,sJODE,1,4.3355
+Lorenz-96 multi-time,sJODE,5,17.678
+Lorenz-96 multi-time,sJODE,10,27.6406
+Lorenz-96 multi-time,sJODE,20,41.593799999999995
+Lorenz-96 multi-time,sJODE,50,72.01769999999999
+Lorenz-96 multi-time,sJODE,100,104.223
+Lorenz-96 multi-time,sJODE,200,201.27100000000002
+Lorenz-96 multi-time,gJODE,1,8.10938
+Lorenz-96 multi-time,gJODE,5,33.780100000000004
+Lorenz-96 multi-time,gJODE,10,51.6826
+Lorenz-96 multi-time,gJODE,20,69.9861
+Lorenz-96 multi-time,gJODE,50,87.3326
+Lorenz-96 multi-time,gJODE,100,97.2849
+Lorenz-96 multi-time,gJODE,200,97.7978
+Lorenz-96 multi-time,SPIN Stage 1,1,8.11238
+Lorenz-96 multi-time,SPIN Stage 1,5,33.0777
+Lorenz-96 multi-time,SPIN Stage 1,10,49.3309
+Lorenz-96 multi-time,SPIN Stage 1,20,63.9752
+Lorenz-96 multi-time,SPIN Stage 1,50,73.9117
+Lorenz-96 multi-time,SPIN Stage 1,100,90.2834
+Lorenz-96 multi-time,SPIN Stage 1,200,94.9674

@@ -50,6 +50,7 @@ BENCHMARKS = {
         "dt": 0.017952179880842408,
         "dim": 12,
         "runs": {
+            "TS-JODE": HERE.parent / "lorenz96_standard/runs/TS-JODE/predictions.npz",
             "JODE": HERE.parent / "lorenz96_standard/runs/JODE/predictions.npz",
             "sJODE": HERE.parent / "lorenz96_standard/runs/sJODE/predictions.npz",
             "gJODE": HERE.parent / "lorenz96_standard/runs/gJODE/predictions.npz",
