@@ -16,7 +16,9 @@ Green 상대오차는 같은 테스트 궤적의 24개 시작점에서 계산했
 
 NumPy, SciPy, Matplotlib를 사용할 수 있는 환경에서 `python analysis/fhn_lorenz96_seed42/green/plot_green_relative_error.py`를 실행하면 FHN 두 조건과 기본 Lorenz-96의 곡선을 다시 계산한다.
 
-## TS-JODE를 포함한 Green 상대오차
+최종 다섯 모델 비교는 [1–200 step 그래프](../verified_green/green_lorenz96.png)와 [CSV](../green_all_horizons.csv)에 있다.
+
+## 과거 7개 지점 비교
 
 ![Lorenz-96 Green relative error](green_ts_jode/green_relative_error_ts_jode.png)
 

@@ -27,6 +27,13 @@ FHN 0%,SPIN,20,0.42666666666666664,16.683000238694127,physical,pooled Frobenius,
 FHN 0%,SPIN,50,1.0666666666666667,110.30681327647139,physical,pooled Frobenius,24
 FHN 0%,SPIN,100,2.1333333333333333,346.523230739746,physical,pooled Frobenius,24
 FHN 0%,SPIN,200,4.266666666666667,1312.3212265296274,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,1,0.021333333333333333,10.561755908925305,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,5,0.10666666666666666,4.3314240462339875,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,10,0.21333333333333332,81.75494885544263,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,20,0.42666666666666664,11.855519943710235,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,50,1.0666666666666667,17.37275499430534,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,100,2.1333333333333333,63.74845920231571,physical,pooled Frobenius,24
+FHN 0%,TS-JODE,200,4.266666666666667,76.0326726808981,physical,pooled Frobenius,24
 FHN 5%,JODE,1,0.021333333333333333,42.26877564213211,physical,pooled Frobenius,24
 FHN 5%,JODE,5,0.10666666666666666,38.8157319227347,physical,pooled Frobenius,24
 FHN 5%,JODE,10,0.21333333333333332,137.67106110032938,physical,pooled Frobenius,24
@@ -55,13 +62,20 @@ FHN 5%,SPIN,20,0.42666666666666664,74.40072674203218,physical,pooled Frobenius,2
 FHN 5%,SPIN,50,1.0666666666666667,62.50568823947329,physical,pooled Frobenius,24
 FHN 5%,SPIN,100,2.1333333333333333,148.60973774169426,physical,pooled Frobenius,24
 FHN 5%,SPIN,200,4.266666666666667,230.39048022623894,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,1,0.021333333333333333,37.4422797766661,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,5,0.10666666666666666,34.91751213091409,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,10,0.21333333333333332,110.75510045400084,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,20,0.42666666666666664,154.41664545119883,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,50,1.0666666666666667,109.57143432523667,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,100,2.1333333333333333,973.6825088454746,physical,pooled Frobenius,24
+FHN 5%,TS-JODE,200,4.266666666666667,10163.379369787841,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,1,0.017952179880842408,0.5806208270210053,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,5,0.08976089940421204,2.486990260159585,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,10,0.1795217988084241,3.8161406528995037,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,20,0.3590435976168482,5.55385133627495,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,50,0.8976089940421204,6.892361268047383,physical,pooled Frobenius,24
 Lorenz-96 기본,JODE,100,1.7952179880842407,11.983466253454948,physical,pooled Frobenius,24
-Lorenz-96 기본,JODE,200,3.5904359761684814,19.903924318896745,physical,pooled Frobenius,24
+Lorenz-96 기본,JODE,200,3.5904359761684814,19.903924318896742,physical,pooled Frobenius,24
 Lorenz-96 기본,sJODE,1,0.017952179880842408,1.668517622112993,physical,pooled Frobenius,24
 Lorenz-96 기본,sJODE,5,0.08976089940421204,7.00806895589956,physical,pooled Frobenius,24
 Lorenz-96 기본,sJODE,10,0.1795217988084241,10.64028850008748,physical,pooled Frobenius,24
@@ -74,8 +88,8 @@ Lorenz-96 기본,gJODE,5,0.08976089940421204,2.2601688117148138,physical,pooled 
 Lorenz-96 기본,gJODE,10,0.1795217988084241,3.4547789169620713,physical,pooled Frobenius,24
 Lorenz-96 기본,gJODE,20,0.3590435976168482,4.9750695134877505,physical,pooled Frobenius,24
 Lorenz-96 기본,gJODE,50,0.8976089940421204,6.230482028090487,physical,pooled Frobenius,24
-Lorenz-96 기본,gJODE,100,1.7952179880842407,10.835469080259028,physical,pooled Frobenius,24
-Lorenz-96 기본,gJODE,200,3.5904359761684814,17.85669628341347,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,100,1.7952179880842407,10.835469080259026,physical,pooled Frobenius,24
+Lorenz-96 기본,gJODE,200,3.5904359761684814,17.856696283413463,physical,pooled Frobenius,24
 Lorenz-96 기본,SPIN,1,0.017952179880842408,3.485524634337732,physical,pooled Frobenius,24
 Lorenz-96 기본,SPIN,5,0.08976089940421204,14.763423893972732,physical,pooled Frobenius,24
 Lorenz-96 기본,SPIN,10,0.1795217988084241,21.18931020300124,physical,pooled Frobenius,24
@@ -83,41 +97,6 @@ Lorenz-96 기본,SPIN,20,0.3590435976168482,25.476900327771766,physical,pooled F
 Lorenz-96 기본,SPIN,50,0.8976089940421204,35.22957260259984,physical,pooled Frobenius,24
 Lorenz-96 기본,SPIN,100,1.7952179880842407,61.0373535790156,physical,pooled Frobenius,24
 Lorenz-96 기본,SPIN,200,3.5904359761684814,122.97942717089677,physical,pooled Frobenius,24
-Lorenz-96 다중 시간척도,JODE,1,0.001,7.865469999999999,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,5,0.005,32.9522,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,10,0.01,50.8594,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,20,0.02,69.41629999999999,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,50,0.05,90.3277,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,100,0.1,98.4022,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,JODE,200,0.2,98.4681,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,1,0.001,4.3355,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,5,0.005,17.678,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,10,0.01,27.6406,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,20,0.02,41.593799999999995,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,50,0.05,72.01769999999999,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,100,0.1,104.223,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,sJODE,200,0.2,201.27100000000002,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,1,0.001,8.10938,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,5,0.005,33.780100000000004,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,10,0.01,51.6826,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,20,0.02,69.9861,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,50,0.05,87.3326,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,100,0.1,97.2849,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,gJODE,200,0.2,97.7978,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,1,0.001,8.11238,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,5,0.005,33.0777,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,10,0.01,49.3309,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,20,0.02,63.9752,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,50,0.05,73.9117,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,100,0.1,90.2834,clean training range normalized,mean of per-origin ratios,24
-Lorenz-96 다중 시간척도,SPIN,200,0.2,94.9674,clean training range normalized,mean of per-origin ratios,24
-FHN 0%,TS-JODE,1,0.021333333333333333,10.561755908925305,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,5,0.10666666666666666,4.3314240462339875,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,10,0.21333333333333332,81.75494885544263,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,20,0.42666666666666664,11.855519943710235,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,50,1.0666666666666667,17.37275499430534,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,100,2.1333333333333333,63.74845920231571,physical,pooled Frobenius,24
-FHN 0%,TS-JODE,200,4.266666666666667,76.0326726808981,physical,pooled Frobenius,24
 Lorenz-96 기본,TS-JODE,1,0.017952179880842408,0.3110311817463782,physical,pooled Frobenius,24
 Lorenz-96 기본,TS-JODE,5,0.08976089940421204,1.4507578134008587,physical,pooled Frobenius,24
 Lorenz-96 기본,TS-JODE,10,0.1795217988084241,2.1932839344032793,physical,pooled Frobenius,24
@@ -125,3 +104,38 @@ Lorenz-96 기본,TS-JODE,20,0.3590435976168482,3.0753663049112094,physical,poole
 Lorenz-96 기본,TS-JODE,50,0.8976089940421204,5.611750117535003,physical,pooled Frobenius,24
 Lorenz-96 기본,TS-JODE,100,1.7952179880842407,8.277584433662824,physical,pooled Frobenius,24
 Lorenz-96 기본,TS-JODE,200,3.5904359761684814,7.171479320474055,physical,pooled Frobenius,24
+Lorenz-96 다중 시간척도,JODE,1,0.001,7.8654705522085715,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,5,0.005,32.952192568645714,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,10,0.01,50.859445982233375,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,20,0.02,69.41628157175819,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,50,0.05,90.32766764503997,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,100,0.1,98.40221960452625,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,JODE,200,0.2,98.46813883478333,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,1,0.001,4.335496519157267,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,5,0.005,17.678009246395735,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,10,0.01,27.64056725643788,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,20,0.02,41.593767066017826,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,50,0.05,72.01766220398359,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,100,0.1,104.22312569602002,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,sJODE,200,0.2,201.2714778069363,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,1,0.001,8.109380435317641,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,5,0.005,33.78005046067232,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,10,0.01,51.68256739866922,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,20,0.02,69.9860520330734,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,50,0.05,87.33261306565461,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,100,0.1,97.28487278619492,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,gJODE,200,0.2,97.79778032476396,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,1,0.001,8.112381844494374,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,5,0.005,33.07773267750685,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,10,0.01,49.33093372623463,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,20,0.02,63.97519575582841,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,50,0.05,73.91168393999385,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,100,0.1,90.28342853599189,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,SPIN,200,0.2,94.96736329857437,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,1,0.001,4.603957935049107,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,5,0.005,18.624383947017716,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,10,0.01,28.794508871156882,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,20,0.02,41.21558009178689,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,50,0.05,63.11327821696491,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,100,0.1,84.50270521478596,training-range normalized,mean per-origin relative Frobenius,24
+Lorenz-96 다중 시간척도,TS-JODE,200,0.2,149.89210423252308,training-range normalized,mean per-origin relative Frobenius,24

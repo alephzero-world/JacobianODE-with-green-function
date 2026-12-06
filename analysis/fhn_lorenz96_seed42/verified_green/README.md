@@ -1,6 +1,6 @@
 # Green relative error: independently recomputed 1–200 steps
 
-The plots cover FHN 0%, FHN 5%, and the standard 12-dimensional Lorenz-96 dataset. The earlier `clean-paper` Lorenz plot is **not** the separate 20× multiscale benchmark. No verified completed 20× TS-JODE prediction file was available for this audit, so it is not plotted.
+The plots cover FHN 0%, FHN 5%, and the standard 12-dimensional Lorenz-96 dataset. The earlier `clean-paper` Lorenz plot is **not** the separate 20× multiscale benchmark. The completed 20× TS-JODE run and its all-step plot are in the [multiscale report](../lorenz96_multiscale/README.md).
 
 For each dataset, the actual NPZ SHA-256 is checked against every model's recorded `data_sha256`. The train/validation/test IDs are taken from that NPZ (26/6/8 trajectories). The saved test Jacobian states, true Jacobians, true rollout values, and true windows are checked for exact equality between models. See `dataset_audit.json`. These checks establish matched recorded data and saved test references, not identical model initialization, optimization, or training duration.
 

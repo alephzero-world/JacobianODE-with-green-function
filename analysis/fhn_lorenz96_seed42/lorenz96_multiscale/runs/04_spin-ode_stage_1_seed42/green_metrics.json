@@ -1,0 +1,75 @@
+{
+  "benchmark": "lorenz96_multiscale_20x",
+  "method": "SPIN-ODE v1.0.0 Stage 1",
+  "seed": 42,
+  "dt": 0.001,
+  "green_normalization": "D^-1 Phi D using training-set channel ranges from this run",
+  "integration": "RK4 on dPhi/dt=J(t)Phi; linear interpolation of adjacent-grid Jacobians",
+  "origins": 24,
+  "origin_selection": "3 uniformly spaced starts per held-out clean trajectory",
+  "horizons": [
+    {
+      "step": 1,
+      "time": 0.001,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.007816937192036013,
+      "mean_green_relative_frobenius_error": 0.08112381844494372,
+      "true_mean_frobenius_energy": 11.836266558408193,
+      "predicted_mean_frobenius_energy": 11.6736502153281
+    },
+    {
+      "step": 5,
+      "time": 0.005,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.03890792007460402,
+      "mean_green_relative_frobenius_error": 0.3307773267750686,
+      "true_mean_frobenius_energy": 12.294092581578772,
+      "predicted_mean_frobenius_energy": 10.568832508197415
+    },
+    {
+      "step": 10,
+      "time": 0.01,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.0673794166321621,
+      "mean_green_relative_frobenius_error": 0.49330933726234627,
+      "true_mean_frobenius_energy": 14.913694640852663,
+      "predicted_mean_frobenius_energy": 9.54774209736806
+    },
+    {
+      "step": 20,
+      "time": 0.02,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.12051995377179772,
+      "mean_green_relative_frobenius_error": 0.6397519575582841,
+      "true_mean_frobenius_energy": 30.790883839458445,
+      "predicted_mean_frobenius_energy": 8.338204554190392
+    },
+    {
+      "step": 50,
+      "time": 0.05,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.1898518665684608,
+      "mean_green_relative_frobenius_error": 0.7391168393999386,
+      "true_mean_frobenius_energy": 37.27899941030602,
+      "predicted_mean_frobenius_energy": 8.186508389933543
+    },
+    {
+      "step": 100,
+      "time": 0.1,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 0.5475778512485102,
+      "mean_green_relative_frobenius_error": 0.9028342853599188,
+      "true_mean_frobenius_energy": 541.4084562800019,
+      "predicted_mean_frobenius_energy": 11.013782241987485
+    },
+    {
+      "step": 200,
+      "time": 0.2,
+      "origins": 24,
+      "mean_green_absolute_entry_error": 2.9279340743691553,
+      "mean_green_relative_frobenius_error": 0.9496736329857437,
+      "true_mean_frobenius_energy": 29377.5099854039,
+      "predicted_mean_frobenius_energy": 15.684485324322566
+    }
+  ]
+}

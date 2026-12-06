@@ -76,10 +76,32 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results", type=Path, help="Directory containing the four model result folders")
     parser.add_argument("output", type=Path, help="Output directory for the CSV and plot")
+    parser.add_argument("--ts-jode", type=Path, help="Path to the completed TS-JODE run")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
 
-    values = {name: calculate(args.results / folder) for name, folder in RUNS.items()}
+    folders = {name: args.results / folder for name, folder in RUNS.items()}
+    if args.ts_jode is not None:
+        folders["TS-JODE"] = args.ts_jode
+
+    reference_data = None
+    reference_arrays = None
+    keys = ("windows_true", "rollout_true", "jacobian_states", "jacobian_true",
+            "green_origin_trajectory_ids", "green_origin_start_indices", "green_path_jacobian_true")
+    for name, folder in folders.items():
+        config = json.loads((folder / "config.json").read_text(encoding="utf-8"))
+        data_hash = config["data_sha256"]
+        if reference_data is not None and reference_data != data_hash:
+            raise ValueError(f"{name}: not common bench (dataset SHA-256 mismatch)")
+        reference_data = data_hash
+        with np.load(folder / "predictions.npz", allow_pickle=False) as arrays:
+            if reference_arrays is None:
+                reference_arrays = {key: arrays[key] for key in keys}
+            else:
+                for key in keys:
+                    np.testing.assert_array_equal(arrays[key], reference_arrays[key], err_msg=f"{name}/{key}")
+
+    values = {name: calculate(folder) for name, folder in folders.items()}
     dt_values = {item["dt"] for item in values.values()}
     origin_values = {item["origins"] for item in values.values()}
     if len(dt_values) != 1 or len(origin_values) != 1:
@@ -88,8 +110,8 @@ def main():
     csv_path = args.output / "green_relative_error_all_steps.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as stream:
         fields = ["step", "time"]
-        fields += [f"{name}_relative_frobenius_error" for name in RUNS]
-        fields += [f"{name}_absolute_entry_error" for name in RUNS]
+        fields += [f"{name}_relative_frobenius_error" for name in values]
+        fields += [f"{name}_absolute_entry_error" for name in values]
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         for k in range(MAX_HORIZON):
@@ -101,19 +123,24 @@ def main():
 
     steps = np.arange(1, MAX_HORIZON + 1)
     fig, ax = plt.subplots(figsize=(9.2, 5.6), constrained_layout=True)
-    colors = {"JODE": "#0072B2", "sJODE": "#E69F00", "gJODE": "#009E73", "SPIN Stage 1": "#CC79A7"}
+    colors = {"JODE": "#2166ac", "sJODE": "#e08214", "gJODE": "#1b9e77",
+              "SPIN Stage 1": "#b2182b", "TS-JODE": "#762a83"}
     for name, item in values.items():
-        ax.plot(steps, item["relative_error"], label=name, color=colors[name], linewidth=2)
-    ax.axhline(1.0, color="#555555", linestyle="--", linewidth=1, label="relative error = 1")
+        ax.plot(steps, item["relative_error"] * 100, label=name, color=colors[name], linewidth=2)
+    ax.axhline(100, color="#555555", linestyle="--", linewidth=1, label="relative error = 100%")
     ax.set_yscale("log")
     ax.set_xlim(1, MAX_HORIZON)
     ax.set_xlabel("Horizon (steps)")
-    ax.set_ylabel("Mean relative Frobenius error")
-    ax.set_title("Lorenz-96 12D, measured 19.55:1 timescale ratio\nGreen response error across all horizons (24 common origins)")
+    ax.set_ylabel("Green relative error (%)")
+    ax.set_title("Multiscale Lorenz-96 (12D, measured 19.55:1)")
     ax.grid(True, which="both", alpha=0.25)
     ax.legend(frameon=True)
     plot_path = args.output / "green_relative_error_all_steps.png"
     fig.savefig(plot_path, dpi=180)
+    svg_path = plot_path.with_suffix(".svg")
+    fig.savefig(svg_path)
+    svg_path.write_text("\n".join(line.rstrip() for line in svg_path.read_text(encoding="utf-8").splitlines()) + "\n",
+                        encoding="utf-8")
     plt.close(fig)
     print(plot_path)
     print(csv_path)
