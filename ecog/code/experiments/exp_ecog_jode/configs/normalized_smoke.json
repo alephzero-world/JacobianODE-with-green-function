@@ -1,0 +1,6 @@
+{
+  "data": {"input_root": "../data/H1_4s_Epochs_20261128_153821", "selection": {"stage": "REM", "intervals": [18]}, "split_unit": "epoch", "preprocessing": {"car": false, "notch": {"enabled": false, "frequencies_hz": [60.0, 120.0], "quality_factor": 30.0}, "bandpass": {"enabled": false, "hz": [0.5, 45.0], "order": 4}}, "normalization": {"enabled": true, "center": "mean", "scale": "range"}, "target_fs": 250.0, "window_samples": 125, "window_stride": 125, "warmup_samples": 75, "split_fractions": [5, 2, 2], "split_seed": 20261128},
+  "model": {"hidden_widths": [256, 256], "dtype": "float64"},
+  "numerics": {"anchor_quadrature_points": 16, "line_quadrature_points": 24, "rk_substeps": 4},
+  "training": {"seeds": [42], "batch_size": 8, "learning_rate": 0.0003, "weight_decay": 0.0001, "gradient_clip_norm": 1.0, "physical_update_clip_norm": 0.000001, "loop_weight": 0.0, "loop_vertices": 20, "max_epochs": 1, "teacher_forcing_steps": 1, "teacher_forcing_fraction": 0.2, "plateau_start_epoch": 1, "plateau_patience": 1, "plateau_min_relative_improvement": 0.00001}
+}

@@ -1,0 +1,163 @@
+{
+  "interval_root": "C:\\Users\\egoni\\OneDrive\\Desktop\\Dynamic systems\\GPFA\\iw\\analysis\\final_hypothesis2_ioi_four_methods\\green_inputs\\interval04_epoch01",
+  "output": "C:\\Users\\egoni\\OneDrive\\Desktop\\Dynamic systems\\GPFA\\iw\\analysis\\final_hypothesis2_ioi_four_methods\\green_response\\interval04_epoch01",
+  "arms": {
+    "jode": {
+      "arm": "jode",
+      "channels": [
+        60,
+        125,
+        61,
+        128,
+        52,
+        62,
+        48,
+        30,
+        59,
+        53,
+        49,
+        50,
+        58,
+        94,
+        95,
+        47
+      ],
+      "split": "test",
+      "samples": 500,
+      "dt": 0.0040000000000000036,
+      "horizon_seconds": 0.20000000000000018,
+      "start_count": 18,
+      "start_stride_seconds": 0.1,
+      "integrator": "expm_midpoint",
+      "aggregate": "median",
+      "coordinate_distance_available": false,
+      "frozen_final_relative_frobenius_error": {
+        "median": 0.014811138006158103,
+        "mean": 0.0186198932845025,
+        "max": 0.03887566197952061
+      },
+      "input_sha256": {
+        "dynamics.npz": "9b6623aef92674e33fbf1652512e1683d516d34bd2884958f0c429cc84b0655b",
+        "dynamics_metadata.json": "7806282bbcf68c80703272bf653b4b434153873bb949364ecf87295fb52cb34a"
+      }
+    },
+    "sode": {
+      "arm": "sode",
+      "channels": [
+        60,
+        125,
+        61,
+        128,
+        52,
+        62,
+        48,
+        30,
+        59,
+        53,
+        49,
+        50,
+        58,
+        94,
+        95,
+        47
+      ],
+      "split": "test",
+      "samples": 500,
+      "dt": 0.0040000000000000036,
+      "horizon_seconds": 0.20000000000000018,
+      "start_count": 18,
+      "start_stride_seconds": 0.1,
+      "integrator": "expm_midpoint",
+      "aggregate": "median",
+      "coordinate_distance_available": false,
+      "frozen_final_relative_frobenius_error": {
+        "median": 0.037913098204132606,
+        "mean": 0.046240195656346066,
+        "max": 0.1357655282818609
+      },
+      "input_sha256": {
+        "dynamics.npz": "662302bb393a4e1053be53cf78a4db4d881bc337704839d84259ef176d459d16",
+        "dynamics_metadata.json": "c897188143a68b41a4c039bd8da3d6e8ca10ed9a8d17b89365c9f2d705e5bcf2"
+      }
+    },
+    "green_rollout": {
+      "arm": "green_rollout",
+      "channels": [
+        60,
+        125,
+        61,
+        128,
+        52,
+        62,
+        48,
+        30,
+        59,
+        53,
+        49,
+        50,
+        58,
+        94,
+        95,
+        47
+      ],
+      "split": "test",
+      "samples": 500,
+      "dt": 0.0040000000000000036,
+      "horizon_seconds": 0.20000000000000018,
+      "start_count": 18,
+      "start_stride_seconds": 0.1,
+      "integrator": "expm_midpoint",
+      "aggregate": "median",
+      "coordinate_distance_available": false,
+      "frozen_final_relative_frobenius_error": {
+        "median": 0.038098283718924306,
+        "mean": 0.046596803461009556,
+        "max": 0.13680167874743956
+      },
+      "input_sha256": {
+        "dynamics.npz": "fdcdb9338c443731aa76a9ca032b327fc405a12a3f0bf2d610bf9e4bfbf38e01",
+        "dynamics_metadata.json": "cb72e518710dbaa0283ce52ae0673cc4a90df1a44a13b55b51881a937557ec52"
+      }
+    },
+    "gjode": {
+      "arm": "gjode",
+      "channels": [
+        60,
+        125,
+        61,
+        128,
+        52,
+        62,
+        48,
+        30,
+        59,
+        53,
+        49,
+        50,
+        58,
+        94,
+        95,
+        47
+      ],
+      "split": "test",
+      "samples": 500,
+      "dt": 0.0040000000000000036,
+      "horizon_seconds": 0.20000000000000018,
+      "start_count": 18,
+      "start_stride_seconds": 0.1,
+      "integrator": "expm_midpoint",
+      "aggregate": "median",
+      "coordinate_distance_available": false,
+      "frozen_final_relative_frobenius_error": {
+        "median": 0.0076838986244442825,
+        "mean": 0.00963310446675169,
+        "max": 0.021820510763887656
+      },
+      "input_sha256": {
+        "dynamics.npz": "fa5948c9519875fea8b24f04a8a937a7303b7743b2b35eeb746b4ae77f4b159f",
+        "dynamics_metadata.json": "b3b197a92e180b57ee7c742b228206cf1c508759d2625ac86d7ae3ecbe995cb9"
+      }
+    }
+  },
+  "inference": "descriptive single-interval analysis; no start-point independence or bout-level confidence interval is claimed"
+}

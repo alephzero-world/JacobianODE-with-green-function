@@ -1,0 +1,4687 @@
+{
+  "input_root": "C:\\Users\\egoni\\AppData\\Local\\Temp\\h1-four-green-iw6aj30q\\green",
+  "intervals": {
+    "NREM": [
+      "NREM_interval01",
+      "NREM_interval02",
+      "NREM_interval03",
+      "NREM_interval04"
+    ],
+    "REM": [
+      "REM_interval01",
+      "REM_interval02",
+      "REM_interval03",
+      "REM_interval18"
+    ]
+  },
+  "independent_unit": "interval",
+  "stage_aggregate": "median across four interval summaries",
+  "difference": "NREM minus REM",
+  "link_measure": "Green response energy",
+  "link_unit": "directed channel-to-channel",
+  "matrix_convention": "receiver row, seed/source column",
+  "channel_area": {
+    "14": "PFC",
+    "47": "PFC",
+    "7": "PMv",
+    "92": "PMv",
+    "50": "M2",
+    "28": "M1",
+    "41": "M1",
+    "19": "S1",
+    "108": "S1",
+    "44": "SPC",
+    "69": "ST",
+    "78": "V1",
+    "102": "V1",
+    "120": "V2",
+    "110": "V4",
+    "85": "VOT"
+  },
+  "area_group": {
+    "PFC": "Executive",
+    "PMv": "Sensorimotor",
+    "M2": "Sensorimotor",
+    "M1": "Sensorimotor",
+    "S1": "Sensorimotor",
+    "SPC": "Parietal",
+    "ST": "Temporal",
+    "V1": "Visual",
+    "V2": "Visual",
+    "V4": "Visual",
+    "VOT": "Visual"
+  },
+  "area_full_names": {
+    "PFC": "Prefrontal cortex",
+    "PMv": "Ventral premotor cortex",
+    "M2": "Medial premotor cortex",
+    "M1": "Primary motor cortex",
+    "S1": "Primary somatosensory cortex",
+    "SPC": "Superior parietal cortex",
+    "ST": "Superior temporal region",
+    "V1": "Primary visual cortex",
+    "V2": "Visual area V2",
+    "V4": "Visual area V4",
+    "VOT": "Ventral occipitotemporal visual cortex"
+  },
+  "layout": [
+    [
+      "Executive",
+      [
+        [
+          "PFC",
+          [
+            14,
+            47
+          ]
+        ]
+      ]
+    ],
+    [
+      "Sensorimotor",
+      [
+        [
+          "PMv",
+          [
+            7,
+            92
+          ]
+        ],
+        [
+          "M2",
+          [
+            50
+          ]
+        ],
+        [
+          "M1",
+          [
+            28,
+            41
+          ]
+        ],
+        [
+          "S1",
+          [
+            19,
+            108
+          ]
+        ]
+      ]
+    ],
+    [
+      "Parietal",
+      [
+        [
+          "SPC",
+          [
+            44
+          ]
+        ]
+      ]
+    ],
+    [
+      "Temporal",
+      [
+        [
+          "ST",
+          [
+            69
+          ]
+        ]
+      ]
+    ],
+    [
+      "Visual",
+      [
+        [
+          "V1",
+          [
+            78,
+            102
+          ]
+        ],
+        [
+          "V2",
+          [
+            120
+          ]
+        ],
+        [
+          "V4",
+          [
+            110
+          ]
+        ],
+        [
+          "VOT",
+          [
+            85
+          ]
+        ]
+      ]
+    ]
+  ],
+  "outer_tracks": {
+    "layout": "three adjacent narrow bars per channel in one radial layer; no gray background",
+    "bar_axes": "none",
+    "whisker": "IQR",
+    "REM/NREM": "log10 total energy, log10 spread, native N_eff",
+    "NREM_minus_REM": "log10 ratio differences for energy/spread; arithmetic difference for N_eff"
+  },
+  "source_design_reference": "https://circos.ca/guide/genomic/",
+  "plots": [
+    {
+      "arm": "jode",
+      "state": "REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -1.2445352998971526,
+          -0.04414473313404301
+        ],
+        "spread": [
+          -2.084025256145825,
+          -0.1276082332666042
+        ],
+        "n_eff": [
+          3.0749962415501226,
+          10.512513560934241
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.06675452810808724
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.04398499263049358
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.033841527020287775
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.03342857909883822
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.028910982379012323
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.026729436657877036
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.022531923598713654
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.02122471596063828
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.02122430272390593
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.01932273512588427
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.018047924211689235
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.016005649125837226
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 102,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.014127229297890898
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.014014881116653121
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.013579779265712381
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.013047724460614018
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.012661037075952957
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 69,
+          "source_area": "M1",
+          "target_area": "ST",
+          "value": 0.012525753695556103
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.012185062052424648
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.012173384276715195
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 120,
+          "source_area": "S1",
+          "target_area": "V2",
+          "value": 0.012145723327267014
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.012064488452981671
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 78,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.011962745610494787
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.011779686388745615
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.011328792253617943
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.011268093421668443
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.011103422123175936
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.010963577027364464
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": 0.010884612826764076
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 102,
+          "source_area": "SPC",
+          "target_area": "V1",
+          "value": 0.010869731114370269
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.010672049145730299
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 102,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.01056124672038376
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.010431645523909776
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 28,
+          "source_area": "PMv",
+          "target_area": "M1",
+          "value": 0.010184704532361932
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 28,
+          "source_area": "PMv",
+          "target_area": "M1",
+          "value": 0.00998128124654292
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 69,
+          "source_area": "PFC",
+          "target_area": "ST",
+          "value": 0.009401131604925336
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.008789254307028404
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 28,
+          "source_area": "ST",
+          "target_area": "M1",
+          "value": 0.008258964807421231
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 120,
+          "source_area": "M1",
+          "target_area": "V2",
+          "value": 0.007576203519734381
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 120,
+          "source_area": "PFC",
+          "target_area": "V2",
+          "value": 0.007421790781104104
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": 0.007403310546943195
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 7,
+          "source_area": "S1",
+          "target_area": "PMv",
+          "value": 0.007324993253334498
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 110,
+          "source_area": "PMv",
+          "target_area": "V4",
+          "value": 0.0070962227591426135
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 69,
+          "source_area": "PMv",
+          "target_area": "ST",
+          "value": 0.007077124872397773
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": 0.006960373817013653
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 102,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.0065449509074366925
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 102,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.006230993419938013
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.006219941074087672
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0062159025294051375
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 120,
+          "source_area": "ST",
+          "target_area": "V2",
+          "value": 0.0057007023637552084
+        }
+      ]
+    },
+    {
+      "arm": "jode",
+      "state": "NREM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -1.2445352998971526,
+          -0.04414473313404301
+        ],
+        "spread": [
+          -2.084025256145825,
+          -0.1276082332666042
+        ],
+        "n_eff": [
+          3.0749962415501226,
+          10.512513560934241
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.04262856252742753
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 44,
+          "source_area": "V2",
+          "target_area": "SPC",
+          "value": 0.03927369462906301
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 44,
+          "source_area": "ST",
+          "target_area": "SPC",
+          "value": 0.03435527340913767
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.03303876997030891
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.029543776188505753
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.029397408196529244
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.028962540333355505
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.028571700700689092
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.027862374489122658
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.025804390191825156
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.023663218482473446
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.023269541036242312
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.021949870181677846
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.02056930268011415
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.020096366438054264
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.018463232370309945
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.018200730003621143
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.017919693346415248
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.017617655653213563
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 102,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.01669233079805136
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 50,
+          "source_area": "V2",
+          "target_area": "M2",
+          "value": 0.016600397087253964
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.016546862068419318
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.015919977912068877
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.0158493497614183
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.015727907170965567
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 47,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.015326420028462292
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.01474339386875479
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 28,
+          "source_area": "V4",
+          "target_area": "M1",
+          "value": 0.014273496979202698
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 108,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.013253435755730998
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.012809734140667724
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.012709176098776621
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 78,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.011512289996927983
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 7,
+          "source_area": "V4",
+          "target_area": "PMv",
+          "value": 0.01135196340171215
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 120,
+          "source_area": "PFC",
+          "target_area": "V2",
+          "value": 0.011334627838332922
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.011116173820754015
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.010909743740144563
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.009911887915245707
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 7,
+          "source_area": "V2",
+          "target_area": "PMv",
+          "value": 0.009743920970629812
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 85,
+          "source_area": "V2",
+          "target_area": "VOT",
+          "value": 0.009742151446590828
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 47,
+          "source_area": "M2",
+          "target_area": "PFC",
+          "value": 0.009499102649717367
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.009433035290629454
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.009349955975789716
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 102,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.0087672363347931
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 110,
+          "source_area": "PMv",
+          "target_area": "V4",
+          "value": 0.008741308780445604
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 28,
+          "source_area": "V2",
+          "target_area": "M1",
+          "value": 0.008611978760864844
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 108,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.008505130313869609
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 102,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.008369652260882281
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.008292739611529562
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 19,
+          "source_area": "V2",
+          "target_area": "S1",
+          "value": 0.008269153736375006
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.008156509840742527
+        }
+      ]
+    },
+    {
+      "arm": "jode",
+      "state": "NREM_minus_REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.9672339367200921,
+          0.9672339367200921
+        ],
+        "spread": [
+          -1.5410337358651438,
+          1.5410337358651438
+        ],
+        "n_eff": [
+          -7.437517319384119,
+          7.437517319384119
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.04309130962561379
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": -0.03892752689277182
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 44,
+          "source_area": "V2",
+          "target_area": "SPC",
+          "value": 0.038182260040417006
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.030786703992540694
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 44,
+          "source_area": "ST",
+          "target_area": "SPC",
+          "value": 0.03023060853830508
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.02883609437839412
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.0284390458162979
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": -0.028186053661156417
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.027354225428169975
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.024144509765402986
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.023370462492948565
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 50,
+          "source_area": "V2",
+          "target_area": "M2",
+          "value": 0.01641715964245067
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.016249497494175924
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.01596399692279337
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": -0.015916430233677753
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.015527159034191666
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.015516970086796122
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.01537274466791538
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": -0.0153103989088148
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": -0.015277700730575647
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 47,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.015087305873577712
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.014624706585570711
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.01440947014817129
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.013880463908649127
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.013847493372469537
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.013717580148415204
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 28,
+          "source_area": "V4",
+          "target_area": "M1",
+          "value": 0.013405752859250246
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.013403622998821356
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.012644827877907976
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 108,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.012612464444466879
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.012568838599209852
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 102,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.012385063414735734
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 69,
+          "source_area": "M1",
+          "target_area": "ST",
+          "value": -0.01146412429099363
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.011243859912563816
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.011205052583260641
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 7,
+          "source_area": "V4",
+          "target_area": "PMv",
+          "value": 0.011148288597925193
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.010580890053315646
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": -0.01039235670453196
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 102,
+          "source_area": "SPC",
+          "target_area": "V1",
+          "value": -0.010212555147934113
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 120,
+          "source_area": "S1",
+          "target_area": "V2",
+          "value": -0.010076669728716769
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": -0.01005074860731587
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.009871071364176389
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.009776485904962651
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 7,
+          "source_area": "V2",
+          "target_area": "PMv",
+          "value": 0.009609747989760695
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 78,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.009482471662830443
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.009438665647432596
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.008738549972647563
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 78,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": -0.008683805784276733
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 85,
+          "source_area": "V2",
+          "target_area": "VOT",
+          "value": 0.008219559222395645
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.007791183224579647
+        }
+      ]
+    },
+    {
+      "arm": "sode",
+      "state": "REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.8432132749780263,
+          -0.7160835857946536
+        ],
+        "spread": [
+          -2.8794563414519243,
+          -1.858353615556545
+        ],
+        "n_eff": [
+          4.23943174433469,
+          12.546102946528567
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0027221561328152136
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.0015161776980242103
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": 0.0012794242372022807
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.0010813772527508664
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0010732263616312077
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.0010603440245141003
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.0010571189746059694
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.001016708249647356
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0009323360725635984
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.0009183461899134711
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.0009046748674766503
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": 0.0008786467135602711
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.0008743050575758739
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0008179710447516332
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": 0.000805436371763656
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 102,
+          "source_area": "SPC",
+          "target_area": "V1",
+          "value": 0.0007670498464138107
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.0007180755022090123
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 110,
+          "source_area": "M2",
+          "target_area": "V4",
+          "value": 0.0007056075498828034
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": 0.0006847984831372766
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0006769282226757551
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 102,
+          "source_area": "VOT",
+          "target_area": "V1",
+          "value": 0.0006380347132637663
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0005895106356947161
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.0005869747089240587
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": 0.0005804904087257498
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.0005699975819169414
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 28,
+          "source_area": "ST",
+          "target_area": "M1",
+          "value": 0.0005698917041130402
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.0005618018277769377
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 110,
+          "source_area": "S1",
+          "target_area": "V4",
+          "value": 0.000554686528807756
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.0005488618249947269
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.000540785845152394
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 110,
+          "source_area": "V1",
+          "target_area": "V4",
+          "value": 0.000523900019294104
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.000511446374401121
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 50,
+          "source_area": "SPC",
+          "target_area": "M2",
+          "value": 0.0004884229318319242
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.00047855100702588787
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.00047150371017807863
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.0004697979745492045
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0004684095964205612
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 28,
+          "source_area": "SPC",
+          "target_area": "M1",
+          "value": 0.0004589304813661549
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.00044800147194283454
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 120,
+          "source_area": "VOT",
+          "target_area": "V2",
+          "value": 0.0004392030545306555
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.00042975518319141894
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 78,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.0004239651281487257
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.0004184407136314991
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.00041661402915112633
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 110,
+          "source_area": "VOT",
+          "target_area": "V4",
+          "value": 0.0004127189409522544
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0003975530009439069
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0003910534919052432
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 19,
+          "source_area": "V1",
+          "target_area": "S1",
+          "value": 0.00038034144173509346
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.00037617665822080814
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 78,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.00036748937298276255
+        }
+      ]
+    },
+    {
+      "arm": "sode",
+      "state": "NREM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.8432132749780263,
+          -0.7160835857946536
+        ],
+        "spread": [
+          -2.8794563414519243,
+          -1.858353615556545
+        ],
+        "n_eff": [
+          4.23943174433469,
+          12.546102946528567
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0020367952716980296
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0016698461245127916
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.001625818309536646
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.0014832498521499047
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.0012249003840839134
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0010605643498993518
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.0010225242824333314
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0009936213772108304
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.00098591967280421
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.0009789323038078054
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0009314526055806399
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 110,
+          "source_area": "V1",
+          "target_area": "V4",
+          "value": 0.0009141057311679895
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.0008973943559957168
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 102,
+          "source_area": "VOT",
+          "target_area": "V1",
+          "value": 0.0008959653326446982
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0008831842602901154
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.0008730984851198792
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.000854531035751044
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0008498639765778961
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0008221069995331173
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 28,
+          "source_area": "V1",
+          "target_area": "M1",
+          "value": 0.0008006809338665275
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0007648096936733389
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 50,
+          "source_area": "S1",
+          "target_area": "M2",
+          "value": 0.0007350923499944617
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 19,
+          "source_area": "V2",
+          "target_area": "S1",
+          "value": 0.0006906048140775725
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.0006902701902987686
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0006870372857327711
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.0006693007349523709
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 120,
+          "source_area": "SPC",
+          "target_area": "V2",
+          "value": 0.0006631583859718638
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 7,
+          "source_area": "M1",
+          "target_area": "PMv",
+          "value": 0.0006566482026133854
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.0006561214115547928
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 14,
+          "source_area": "PFC",
+          "target_area": "PFC",
+          "value": 0.0006267861115532842
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 92,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0006125656165989119
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 47,
+          "source_area": "M2",
+          "target_area": "PFC",
+          "value": 0.0006117427847217083
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0006061409090207083
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0006054727572819014
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0006040071632300815
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 14,
+          "source_area": "V1",
+          "target_area": "PFC",
+          "value": 0.0006036029573036061
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0006014697313712015
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 110,
+          "source_area": "VOT",
+          "target_area": "V4",
+          "value": 0.0005986723672892092
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.0005855233644939328
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 69,
+          "source_area": "PFC",
+          "target_area": "ST",
+          "value": 0.0005835751751782899
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.0005791623408567888
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.0005760686856781657
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.0005711503039352294
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.0005529382680822034
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 7,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005485361688033801
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 69,
+          "source_area": "S1",
+          "target_area": "ST",
+          "value": 0.0005472160698922238
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0005454982052094883
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 14,
+          "source_area": "M1",
+          "target_area": "PFC",
+          "value": 0.0005447576416485454
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 44,
+          "source_area": "V2",
+          "target_area": "SPC",
+          "value": 0.0005375906141100473
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.0005263704314466153
+        }
+      ]
+    },
+    {
+      "arm": "sode",
+      "state": "NREM_minus_REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.07559484641499947,
+          0.07559484641499947
+        ],
+        "spread": [
+          -0.8978808807310041,
+          0.8978808807310041
+        ],
+        "n_eff": [
+          -5.583613430308879,
+          5.583613430308879
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": -0.0019000491332820963
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": -0.0014750856574255742
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0014472846360033135
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.001215333062614299
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": -0.001030101847797307
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.0008942715123816138
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": -0.0008893644397206679
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.0008396199590759127
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": -0.0008351693474483453
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 28,
+          "source_area": "V1",
+          "target_area": "M1",
+          "value": 0.0007301998342208735
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.0007203055945061419
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 50,
+          "source_area": "S1",
+          "target_area": "M2",
+          "value": 0.0006998668161006732
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": -0.0006888581129959368
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": -0.0006647976178803566
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": -0.0006605153407403688
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0006531378748654356
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 7,
+          "source_area": "M1",
+          "target_area": "PMv",
+          "value": 0.0006497100193813693
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0006308091667079329
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0006265694559525688
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0005937940533063689
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 14,
+          "source_area": "V1",
+          "target_area": "PFC",
+          "value": 0.0005829678529929556
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.0005793268800434017
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 110,
+          "source_area": "M2",
+          "target_area": "V4",
+          "value": -0.0005779635599720686
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": -0.0005683675837049028
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0005525919479054382
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": -0.0005481704656764949
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0005379182008613754
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 92,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005370049694602139
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 19,
+          "source_area": "V2",
+          "target_area": "S1",
+          "value": 0.0005314048838306073
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 7,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005204032617442468
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": -0.0005202151247048292
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0005148385764295136
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.0005108658048467203
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": -0.000508977135276715
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.000504206752586123
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 14,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.0004949995626675493
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 110,
+          "source_area": "S1",
+          "target_area": "V4",
+          "value": -0.0004948679526267673
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0004921307683848721
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.0004828351157140989
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0004779926173947236
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 14,
+          "source_area": "ST",
+          "target_area": "PFC",
+          "value": 0.0004723727943336289
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": -0.00047033511677934526
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 14,
+          "source_area": "PFC",
+          "target_area": "PFC",
+          "value": 0.0004591200093431206
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0004569780348071371
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 120,
+          "source_area": "SPC",
+          "target_area": "V2",
+          "value": 0.00043026601985844806
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.00042634454560573946
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 14,
+          "source_area": "M1",
+          "target_area": "PFC",
+          "value": 0.00042294352488983505
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.0004229058276358044
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.00041787114352238034
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.00041333990092562206
+        }
+      ]
+    },
+    {
+      "arm": "sgjode",
+      "state": "REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.8426772346822813,
+          -0.716062533283081
+        ],
+        "spread": [
+          -2.856390558786061,
+          -1.8738890771941932
+        ],
+        "n_eff": [
+          4.416852075154385,
+          12.40095927415414
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0027595507972710182
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.0014473134952297808
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": 0.0012762977988549909
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.0011464672646993338
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0011415616462307537
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0010611925417946953
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.0010503361600517497
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.0009871249999072618
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0009314047770998207
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.0008991157348664237
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": 0.0008853848477050038
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.0008852424433779195
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0008820885627455385
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.0008091904532082015
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": 0.0007928774308330147
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 102,
+          "source_area": "SPC",
+          "target_area": "V1",
+          "value": 0.0007725271530878276
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.000766331251728449
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 110,
+          "source_area": "M2",
+          "target_area": "V4",
+          "value": 0.0006740937836786339
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": 0.0006544875810276648
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 102,
+          "source_area": "VOT",
+          "target_area": "V1",
+          "value": 0.0006529323609609891
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0006271182554642172
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.000621635044849624
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 110,
+          "source_area": "S1",
+          "target_area": "V4",
+          "value": 0.0006086258182055203
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.0005985715895110383
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.0005887965952852001
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 28,
+          "source_area": "ST",
+          "target_area": "M1",
+          "value": 0.0005737558530469775
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": 0.0005734836121611543
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0005544964853424325
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.0005385005367122359
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0005374436645013715
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.0005276206780812634
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0005250640759765595
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0005153365937483406
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.000513919457593559
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 110,
+          "source_area": "V1",
+          "target_area": "V4",
+          "value": 0.0005135758275222637
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 50,
+          "source_area": "SPC",
+          "target_area": "M2",
+          "value": 0.0005041782730053585
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 120,
+          "source_area": "VOT",
+          "target_area": "V2",
+          "value": 0.00048706795200562786
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 78,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0004784256367412683
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0004669085511143339
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0004557631801485315
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 110,
+          "source_area": "VOT",
+          "target_area": "V4",
+          "value": 0.00045162590727637077
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 28,
+          "source_area": "SPC",
+          "target_area": "M1",
+          "value": 0.00044584869569583947
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0004409369965699359
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 78,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.000440418046824319
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.00043429978032701494
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.00041588585721183256
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 44,
+          "source_area": "ST",
+          "target_area": "SPC",
+          "value": 0.0004128333745064797
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.00040438584741872633
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.0004021924333068168
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 19,
+          "source_area": "V1",
+          "target_area": "S1",
+          "value": 0.0003991674730762921
+        }
+      ]
+    },
+    {
+      "arm": "sgjode",
+      "state": "NREM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.8426772346822813,
+          -0.716062533283081
+        ],
+        "spread": [
+          -2.856390558786061,
+          -1.8738890771941932
+        ],
+        "n_eff": [
+          4.416852075154385,
+          12.40095927415414
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0020293532465716557
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0017234029822991589
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0016484156429875053
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.0015164534339446479
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.0012509751022622526
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.0010638576391736785
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0010596322548660237
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.001030276619732123
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0010287661563923316
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.0010160228332618084
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 110,
+          "source_area": "V1",
+          "target_area": "V4",
+          "value": 0.0009877081960901087
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.0009326023469653547
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0009137452098195464
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.0009075647647531439
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 102,
+          "source_area": "VOT",
+          "target_area": "V1",
+          "value": 0.0009035016013184596
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0008923932011089565
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0008878059762106615
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0008263739144373979
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0008152345122722504
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.00080756122494967
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 28,
+          "source_area": "V1",
+          "target_area": "M1",
+          "value": 0.0007995214209702122
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0007724699596194448
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 50,
+          "source_area": "S1",
+          "target_area": "M2",
+          "value": 0.0007347345331358624
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.000691173762991013
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.0006906288090213188
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0006794807704444121
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0006759895542628265
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.000666508932431219
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 19,
+          "source_area": "V2",
+          "target_area": "S1",
+          "value": 0.0006617540660435423
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 47,
+          "source_area": "M2",
+          "target_area": "PFC",
+          "value": 0.0006613976932299551
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 120,
+          "source_area": "SPC",
+          "target_area": "V2",
+          "value": 0.0006556181369072826
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 7,
+          "source_area": "M1",
+          "target_area": "PMv",
+          "value": 0.0006508544046476196
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 92,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0006405764062089631
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.0006260964329902155
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 14,
+          "source_area": "PFC",
+          "target_area": "PFC",
+          "value": 0.0006212374898790149
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0006145827473646227
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 69,
+          "source_area": "PFC",
+          "target_area": "ST",
+          "value": 0.0006089247230879855
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 110,
+          "source_area": "VOT",
+          "target_area": "V4",
+          "value": 0.0005958184135863979
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.0005932989461671881
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 14,
+          "source_area": "V1",
+          "target_area": "PFC",
+          "value": 0.0005928566489967935
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.0005789210146065946
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.0005773814930885083
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.0005742745160653729
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 69,
+          "source_area": "S1",
+          "target_area": "ST",
+          "value": 0.0005526337439374901
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 7,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005524170962417865
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0005516566340685123
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.0005390779320844029
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 14,
+          "source_area": "M1",
+          "target_area": "PFC",
+          "value": 0.0005357225103460499
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 14,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.0005275570944734075
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 78,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.000512121366451487
+        }
+      ]
+    },
+    {
+      "arm": "sgjode",
+      "state": "NREM_minus_REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.0760762561774524,
+          0.0760762561774524
+        ],
+        "spread": [
+          -0.8564672904396984,
+          0.8564672904396984
+        ],
+        "n_eff": [
+          -5.618581598129911,
+          5.618581598129911
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": -0.0019331768828336204
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0014748567612292232
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": -0.0014189640774996237
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.0012402530187642247
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": -0.0010303399334117465
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": -0.0008367703423996136
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": -0.0008165044773179612
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.0008035177033941406
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.0008006343228263548
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.0007627130589791284
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 28,
+          "source_area": "V1",
+          "target_area": "M1",
+          "value": 0.0007317669731162561
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 50,
+          "source_area": "S1",
+          "target_area": "M2",
+          "value": 0.0007056741906912097
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 120,
+          "source_area": "V1",
+          "target_area": "V2",
+          "value": -0.0006937734733196959
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.0006622104405044635
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0006552464074472974
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.0006546107501924941
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": -0.0006541570789546667
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": -0.0006402619539549838
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 7,
+          "source_area": "M1",
+          "target_area": "PMv",
+          "value": 0.0006394243760897853
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": -0.0005997568180918365
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 14,
+          "source_area": "V1",
+          "target_area": "PFC",
+          "value": 0.0005755972091500987
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 19,
+          "source_area": "M1",
+          "target_area": "S1",
+          "value": 0.0005730029762438001
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 110,
+          "source_area": "S1",
+          "target_area": "V4",
+          "value": -0.0005640740425452127
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": -0.0005639104037513156
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.000563368068617789
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.0005611402623105637
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": -0.0005604274075072803
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 92,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005556583145717224
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.0005547643805671518
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 110,
+          "source_area": "M2",
+          "target_area": "V4",
+          "value": -0.0005319533732612309
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 7,
+          "source_area": "M2",
+          "target_area": "PMv",
+          "value": 0.0005143222628698647
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.0005068539967567516
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.000505372331446327
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.00050389685869536
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.0005008311039958529
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 19,
+          "source_area": "V2",
+          "target_area": "S1",
+          "value": 0.0004989364103200444
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": -0.000493603544450483
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.0004917264315972265
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": -0.0004914977330868302
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 14,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.00048463485583252834
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.0004834516920982336
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.000476507343897124
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 110,
+          "source_area": "V1",
+          "target_area": "V4",
+          "value": 0.000474132368567845
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.0004728082132496105
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 14,
+          "source_area": "ST",
+          "target_area": "PFC",
+          "value": 0.00046772222518243884
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.00046525701622208624
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 14,
+          "source_area": "PFC",
+          "target_area": "PFC",
+          "value": 0.0004631230885479286
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 120,
+          "source_area": "VOT",
+          "target_area": "V2",
+          "value": -0.00046158879766972045
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.0004363394025765157
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 50,
+          "source_area": "V1",
+          "target_area": "M2",
+          "value": 0.00043434706270129096
+        }
+      ]
+    },
+    {
+      "arm": "gjode",
+      "state": "REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -1.2848732894544521,
+          -0.07815121003485327
+        ],
+        "spread": [
+          -2.085741500163009,
+          -0.12734178375795002
+        ],
+        "n_eff": [
+          3.095749526423709,
+          10.835172898417479
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.06690585475036778
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.05031570288534321
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.047301052059681034
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.04325983815578764
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.036202352770541325
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.02601141813800142
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.025912418653857718
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.0253505412410213
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.01939163696741169
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.0191373152559494
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.01803492892925018
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.017355074280588967
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.015333407599233961
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 102,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": 0.015172355392610092
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.014979987519635734
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.014495708261486145
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.014380318457449064
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.014253970940647832
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.01418635286709493
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 102,
+          "source_area": "V4",
+          "target_area": "V1",
+          "value": 0.014175194590351863
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.014111520927745206
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 69,
+          "source_area": "M1",
+          "target_area": "ST",
+          "value": 0.013435527345269762
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 78,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.013060082874054224
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.012786157440247591
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 120,
+          "source_area": "S1",
+          "target_area": "V2",
+          "value": 0.012574682417204379
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 120,
+          "source_area": "PFC",
+          "target_area": "V2",
+          "value": 0.012302420317646695
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": 0.012202887624046251
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.011973500307867958
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": 0.011519099343551328
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.010881322947861299
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.010682675156084136
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.009923851638156667
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 69,
+          "source_area": "PFC",
+          "target_area": "ST",
+          "value": 0.009788878495469978
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": 0.009484750052717577
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 120,
+          "source_area": "M1",
+          "target_area": "V2",
+          "value": 0.008913461490681509
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 28,
+          "source_area": "PMv",
+          "target_area": "M1",
+          "value": 0.008884648343766292
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.008850869359664957
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 110,
+          "source_area": "PMv",
+          "target_area": "V4",
+          "value": 0.00845082887055425
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 78,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.008410433463902307
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 28,
+          "source_area": "PMv",
+          "target_area": "M1",
+          "value": 0.008124681237332603
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 69,
+          "source_area": "PMv",
+          "target_area": "ST",
+          "value": 0.007429810567048882
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 28,
+          "source_area": "ST",
+          "target_area": "M1",
+          "value": 0.007358091855035195
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 110,
+          "source_area": "M1",
+          "target_area": "V4",
+          "value": 0.007273693960964677
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 7,
+          "source_area": "S1",
+          "target_area": "PMv",
+          "value": 0.007198978605225295
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 85,
+          "source_area": "M2",
+          "target_area": "VOT",
+          "value": 0.006896639517135317
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 102,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.006886700637540799
+        },
+        {
+          "source_channel": 44,
+          "target_channel": 102,
+          "source_area": "SPC",
+          "target_area": "V1",
+          "value": 0.006835720808189945
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.006808311934871951
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 85,
+          "source_area": "S1",
+          "target_area": "VOT",
+          "value": 0.006791621470466964
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 102,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.006697414809708655
+        }
+      ]
+    },
+    {
+      "arm": "gjode",
+      "state": "NREM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -1.2848732894544521,
+          -0.07815121003485327
+        ],
+        "spread": [
+          -2.085741500163009,
+          -0.12734178375795002
+        ],
+        "n_eff": [
+          3.095749526423709,
+          10.835172898417479
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 120,
+          "target_channel": 44,
+          "source_area": "V2",
+          "target_area": "SPC",
+          "value": 0.043721237188763154
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.03702152401688684
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 44,
+          "source_area": "ST",
+          "target_area": "SPC",
+          "value": 0.03318546812508475
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.03162601900608257
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.02811225897076223
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.02789654680735456
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.027031629094506463
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.026180828591885634
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.0254563884328262
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 85,
+          "source_area": "M1",
+          "target_area": "VOT",
+          "value": 0.024711492512739783
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": 0.02269045718056154
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.021701236377332952
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.020717040168776294
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.02012077039720323
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 28,
+          "source_area": "S1",
+          "target_area": "M1",
+          "value": 0.019228081631510036
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.018742001871188494
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.017499129169719956
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.016705441179974023
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.01631016391236674
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.016302987868326752
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.016092912675088236
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.015938161939146506
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 102,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.01578425834937434
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 47,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.015006718285699484
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 50,
+          "source_area": "V2",
+          "target_area": "M2",
+          "value": 0.013804589702477148
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.013521920636445445
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 28,
+          "source_area": "V4",
+          "target_area": "M1",
+          "value": 0.013456638233446765
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.012267143984692704
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 108,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.012003923078649129
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 78,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.011892799530210836
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.011813915093892086
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.011636699781262212
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 7,
+          "source_area": "V4",
+          "target_area": "PMv",
+          "value": 0.010429934890461831
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 47,
+          "source_area": "M2",
+          "target_area": "PFC",
+          "value": 0.010161620706105781
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.01014254137401429
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 44,
+          "source_area": "M2",
+          "target_area": "SPC",
+          "value": 0.009978774266343672
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.009685063892161304
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 85,
+          "source_area": "V2",
+          "target_area": "VOT",
+          "value": 0.009344466368514817
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 78,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.009298989144551559
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 120,
+          "source_area": "PFC",
+          "target_area": "V2",
+          "value": 0.00924867649286736
+        },
+        {
+          "source_channel": 102,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.009053771331857035
+        },
+        {
+          "source_channel": 85,
+          "target_channel": 44,
+          "source_area": "VOT",
+          "target_area": "SPC",
+          "value": 0.008796456391900222
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 7,
+          "source_area": "V2",
+          "target_area": "PMv",
+          "value": 0.008593667279145708
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 28,
+          "source_area": "PMv",
+          "target_area": "M1",
+          "value": 0.008590291277181895
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 69,
+          "source_area": "PFC",
+          "target_area": "ST",
+          "value": 0.008358243922629375
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 110,
+          "source_area": "PMv",
+          "target_area": "V4",
+          "value": 0.008224775393901321
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 102,
+          "source_area": "M1",
+          "target_area": "V1",
+          "value": 0.008112975894329733
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 102,
+          "source_area": "V1",
+          "target_area": "V1",
+          "value": 0.00809175134794522
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 28,
+          "source_area": "V2",
+          "target_area": "M1",
+          "value": 0.008087150408967854
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 108,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.007894392151362072
+        }
+      ]
+    },
+    {
+      "arm": "gjode",
+      "state": "NREM_minus_REM",
+      "displayed_link_count": 50,
+      "bar_count": 48,
+      "bar_axis_count": 0,
+      "whisker": "25th-75th percentile across intervals; NREM-REM uses all 16 cross-stage interval contrasts",
+      "max_links": 50,
+      "minimum_absolute_link_quantile": 0.0,
+      "metric_scales": {
+        "total_energy": [
+          -0.9580151652171183,
+          0.9580151652171183
+        ],
+        "spread": [
+          -1.530971002091186,
+          1.530971002091186
+        ],
+        "n_eff": [
+          -7.6231057633049915,
+          7.6231057633049915
+        ]
+      },
+      "links": [
+        {
+          "source_channel": 50,
+          "target_channel": 78,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": -0.04581228982391135
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 78,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.04421539756980625
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 44,
+          "source_area": "V2",
+          "target_area": "SPC",
+          "value": 0.04257212781863788
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": -0.0409953588583922
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.03960205037287988
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 78,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.03131819897189418
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.02991570665994303
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 44,
+          "source_area": "ST",
+          "target_area": "SPC",
+          "value": 0.028899494941175954
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.02485573025790005
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 44,
+          "source_area": "V1",
+          "target_area": "SPC",
+          "value": 0.023451535811530644
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 85,
+          "source_area": "V4",
+          "target_area": "VOT",
+          "value": 0.0221580350053841
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 102,
+          "source_area": "S1",
+          "target_area": "V1",
+          "value": -0.021827146964469524
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 120,
+          "source_area": "PMv",
+          "target_area": "V2",
+          "value": -0.02072714790805266
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 44,
+          "source_area": "V4",
+          "target_area": "SPC",
+          "value": 0.015123474158729533
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 50,
+          "source_area": "PMv",
+          "target_area": "M2",
+          "value": 0.01498558726156373
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 47,
+          "source_area": "PMv",
+          "target_area": "PFC",
+          "value": 0.014786329104498383
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": 0.014306918663907861
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 50,
+          "source_area": "V2",
+          "target_area": "M2",
+          "value": 0.013634098268553189
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 85,
+          "source_area": "PFC",
+          "target_area": "VOT",
+          "value": 0.013616550709276084
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 19,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": -0.013339927303370396
+        },
+        {
+          "source_channel": 28,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.013148831040332447
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 69,
+          "source_area": "M1",
+          "target_area": "ST",
+          "value": -0.012583278851561314
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 44,
+          "source_area": "PFC",
+          "target_area": "SPC",
+          "value": 0.012563139208120598
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 85,
+          "source_area": "ST",
+          "target_area": "VOT",
+          "value": 0.01237402985404787
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 102,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": 0.01225073625295191
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 44,
+          "source_area": "PMv",
+          "target_area": "SPC",
+          "value": 0.012005472630220247
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 28,
+          "source_area": "V4",
+          "target_area": "M1",
+          "value": 0.011976612194248693
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 28,
+          "source_area": "M2",
+          "target_area": "M1",
+          "value": -0.0116317787470883
+        },
+        {
+          "source_channel": 41,
+          "target_channel": 44,
+          "source_area": "M1",
+          "target_area": "SPC",
+          "value": 0.011269901037538272
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": 0.011010105878885419
+        },
+        {
+          "source_channel": 7,
+          "target_channel": 108,
+          "source_area": "PMv",
+          "target_area": "S1",
+          "value": 0.010647449289942728
+        },
+        {
+          "source_channel": 108,
+          "target_channel": 120,
+          "source_area": "S1",
+          "target_area": "V2",
+          "value": -0.01049313091670648
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": -0.01033806177876899
+        },
+        {
+          "source_channel": 69,
+          "target_channel": 78,
+          "source_area": "ST",
+          "target_area": "V1",
+          "value": -0.010336075145655953
+        },
+        {
+          "source_channel": 110,
+          "target_channel": 7,
+          "source_area": "V4",
+          "target_area": "PMv",
+          "value": 0.010164209400661161
+        },
+        {
+          "source_channel": 78,
+          "target_channel": 85,
+          "source_area": "V1",
+          "target_area": "VOT",
+          "value": 0.010147096380702613
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 78,
+          "source_area": "V2",
+          "target_area": "V1",
+          "value": 0.00978665110941452
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 50,
+          "source_area": "PFC",
+          "target_area": "M2",
+          "value": 0.00946084345999393
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 85,
+          "source_area": "PMv",
+          "target_area": "VOT",
+          "value": -0.00936615746120897
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 102,
+          "source_area": "M2",
+          "target_area": "V1",
+          "value": -0.009239487744029707
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 102,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.009129850004274555
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 19,
+          "source_area": "PFC",
+          "target_area": "S1",
+          "value": 0.009017166985148501
+        },
+        {
+          "source_channel": 19,
+          "target_channel": 44,
+          "source_area": "S1",
+          "target_area": "SPC",
+          "value": 0.008984979876723004
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 28,
+          "source_area": "PFC",
+          "target_area": "M1",
+          "value": 0.00891507893708536
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 110,
+          "source_area": "V2",
+          "target_area": "V4",
+          "value": 0.008818150233031827
+        },
+        {
+          "source_channel": 47,
+          "target_channel": 78,
+          "source_area": "PFC",
+          "target_area": "V1",
+          "value": 0.008743539860908336
+        },
+        {
+          "source_channel": 120,
+          "target_channel": 7,
+          "source_area": "V2",
+          "target_area": "PMv",
+          "value": 0.00830635299550292
+        },
+        {
+          "source_channel": 50,
+          "target_channel": 47,
+          "source_area": "M2",
+          "target_area": "PFC",
+          "value": 0.008261429520369784
+        },
+        {
+          "source_channel": 14,
+          "target_channel": 110,
+          "source_area": "PFC",
+          "target_area": "V4",
+          "value": -0.008143868700196611
+        },
+        {
+          "source_channel": 92,
+          "target_channel": 102,
+          "source_area": "PMv",
+          "target_area": "V1",
+          "value": -0.008123056534539423
+        }
+      ]
+    }
+  ]
+}

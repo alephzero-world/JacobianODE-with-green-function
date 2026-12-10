@@ -1,0 +1,2 @@
+step,train_last_batch_loss,val_clean_mse,val_selection_mse,bad_checks,elapsed_seconds,epoch,learning_rate,train_last_batch_trajectory_loss,train_last_batch_loop_loss,teacher_forcing_alpha
+2,0.0006248769936495523,0.05561917909083228,0.05561917909083228,0,9.640699455980211,1.0,9.996352045099714e-05,0.0006248517450403434,2.5248609208929444e-05,0.999

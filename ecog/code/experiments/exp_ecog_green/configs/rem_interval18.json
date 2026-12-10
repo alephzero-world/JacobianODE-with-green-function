@@ -1,0 +1,26 @@
+{
+  "input": {
+    "interval_root": "analysis/ecog_intervals/REM_interval18",
+    "split": "test",
+    "arms": {
+      "jode": "seed-42/jode",
+      "sjode": "seed-42/sode"
+    }
+  },
+  "green": {
+    "horizon_seconds": 0.2,
+    "start_stride_seconds": 0.1,
+    "boundary_margin_seconds": 0.05,
+    "window_samples": 125,
+    "window_boundary_exclusion_seconds": 0.0,
+    "integrator": "expm_midpoint",
+    "perturbation_amplitude": 1.0,
+    "aggregate": "median",
+    "epsilon": 1e-15
+  },
+  "coordinates": {
+    "csv_path": null,
+    "required": false
+  },
+  "output_root": "analysis/ecog_green_REM_interval18"
+}

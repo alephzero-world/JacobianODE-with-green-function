@@ -1,0 +1,39 @@
+{
+  "arm": "green_rollout",
+  "channels": [
+    60,
+    125,
+    61,
+    128,
+    52,
+    62,
+    48,
+    30,
+    59,
+    53,
+    49,
+    50,
+    58,
+    94,
+    95,
+    47
+  ],
+  "split": "test",
+  "samples": 500,
+  "dt": 0.0040000000000000036,
+  "horizon_seconds": 0.20000000000000018,
+  "start_count": 18,
+  "start_stride_seconds": 0.1,
+  "integrator": "expm_midpoint",
+  "aggregate": "median",
+  "coordinate_distance_available": false,
+  "frozen_final_relative_frobenius_error": {
+    "median": 0.038098283718924306,
+    "mean": 0.046596803461009556,
+    "max": 0.13680167874743956
+  },
+  "input_sha256": {
+    "dynamics.npz": "fdcdb9338c443731aa76a9ca032b327fc405a12a3f0bf2d610bf9e4bfbf38e01",
+    "dynamics_metadata.json": "cb72e518710dbaa0283ce52ae0673cc4a90df1a44a13b55b51881a937557ec52"
+  }
+}

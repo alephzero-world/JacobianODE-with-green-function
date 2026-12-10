@@ -1,0 +1,28 @@
+{
+  "input": {
+    "interval_root": "C:\\Users\\egoni\\OneDrive\\Desktop\\Dynamic systems\\GPFA\\iw\\analysis\\final_hypothesis2_ioi_four_methods\\green_inputs\\interval05_epoch01",
+    "split": "test",
+    "arms": {
+      "jode": "seed-42/jode",
+      "sode": "seed-42/sode",
+      "green_rollout": "seed-42/green_rollout",
+      "gjode": "seed-42/gjode"
+    }
+  },
+  "green": {
+    "horizon_seconds": 0.2,
+    "start_stride_seconds": 0.1,
+    "boundary_margin_seconds": 0.05,
+    "window_samples": 125,
+    "window_boundary_exclusion_seconds": 0.0,
+    "integrator": "expm_midpoint",
+    "perturbation_amplitude": 1.0,
+    "aggregate": "median",
+    "epsilon": 1e-15
+  },
+  "coordinates": {
+    "csv_path": null,
+    "required": false
+  },
+  "output_root": "C:\\Users\\egoni\\OneDrive\\Desktop\\Dynamic systems\\GPFA\\iw\\analysis\\final_hypothesis2_ioi_four_methods\\green_response\\interval05_epoch01"
+}

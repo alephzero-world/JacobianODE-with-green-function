@@ -1,0 +1,179 @@
+{
+  "input_root": "C:\\Users\\egoni\\AppData\\Local\\Temp\\ioi-four-method-_10em1y_\\training",
+  "design": {
+    "channels": [
+      60,
+      125,
+      61,
+      128,
+      52,
+      62,
+      48,
+      30,
+      59,
+      53,
+      49,
+      50,
+      58,
+      94,
+      95,
+      47
+    ],
+    "source_fs": 1000.0,
+    "target_fs": 250.0,
+    "dt": 0.004,
+    "warmup": 75,
+    "split_unit": "interval",
+    "window_shapes": {
+      "train": [
+        48,
+        125,
+        16
+      ],
+      "val": [
+        12,
+        125,
+        16
+      ],
+      "test": [
+        12,
+        125,
+        16
+      ]
+    },
+    "group_assignment": {
+      "IOI_source01": "train",
+      "IOI_source06": "train",
+      "IOI_source05": "train",
+      "IOI_source04": "train",
+      "IOI_source03": "val",
+      "IOI_source02": "test"
+    },
+    "preprocessing": {
+      "car": false,
+      "notch": {
+        "enabled": false,
+        "frequencies_hz": [
+          60.0,
+          120.0
+        ],
+        "quality_factor": 30.0
+      },
+      "bandpass": {
+        "enabled": false,
+        "hz": [
+          0.5,
+          45.0
+        ],
+        "order": 4
+      }
+    },
+    "normalization": {
+      "enabled": true,
+      "fit_split": "train",
+      "center_method": "mean",
+      "scale_method": "range"
+    }
+  },
+  "overall": [
+    {
+      "method": "JODE",
+      "epochs": 84,
+      "training_seconds": 78.72494553588331,
+      "validation_raw_mse": 148950.53237822154,
+      "test_raw_mse": 146718.55108227406,
+      "test_scaled_mse": 0.02049386539477461,
+      "test_improvement_over_zero_j_percent": 56.82978006978745,
+      "median_green_total_energy": 0.14333366706961906,
+      "median_green_spread": 0.03740548015982009,
+      "median_green_n_eff": 9.34283536815657
+    },
+    {
+      "method": "sJODE",
+      "epochs": 300,
+      "training_seconds": 280.4781876858324,
+      "validation_raw_mse": 144904.2462470417,
+      "test_raw_mse": 168068.30599420136,
+      "test_scaled_mse": 0.02398587658215294,
+      "test_improvement_over_zero_j_percent": 50.547864059812696,
+      "median_green_total_energy": 0.1548987951207505,
+      "median_green_spread": 0.015001020049740686,
+      "median_green_n_eff": 8.112298030866063
+    },
+    {
+      "method": "sgJODE",
+      "epochs": 300,
+      "training_seconds": 362.7423246265389,
+      "validation_raw_mse": 145287.24473107734,
+      "test_raw_mse": 167785.60730592711,
+      "test_scaled_mse": 0.02394806747840175,
+      "test_improvement_over_zero_j_percent": 50.63104484681447,
+      "median_green_total_energy": 0.1546689644993744,
+      "median_green_spread": 0.015021119011256757,
+      "median_green_n_eff": 7.848477220906224
+    },
+    {
+      "method": "gJODE",
+      "epochs": 80,
+      "training_seconds": 98.28187151812017,
+      "validation_raw_mse": 144216.49726450143,
+      "test_raw_mse": 139229.1192471151,
+      "test_scaled_mse": 0.019359039241186343,
+      "test_improvement_over_zero_j_percent": 59.03345790801012,
+      "median_green_total_energy": 0.13936091450521926,
+      "median_green_spread": 0.025717704543543253,
+      "median_green_n_eff": 8.299401687381348
+    }
+  ],
+  "pairwise": [
+    {
+      "method_a": "JODE",
+      "method_b": "sJODE",
+      "prediction_disagreement_mse": 38951.64599636628,
+      "relative_physical_j_distance": 1.1718675570053456,
+      "relative_energy_matrix_distance": 0.33039321236569624,
+      "off_diagonal_energy_correlation": 0.3517901974938774
+    },
+    {
+      "method_a": "JODE",
+      "method_b": "sgJODE",
+      "prediction_disagreement_mse": 40633.21898739576,
+      "relative_physical_j_distance": 1.1935758880765188,
+      "relative_energy_matrix_distance": 0.3320206480523601,
+      "off_diagonal_energy_correlation": 0.33035000878301196
+    },
+    {
+      "method_a": "JODE",
+      "method_b": "gJODE",
+      "prediction_disagreement_mse": 1216.6239001712804,
+      "relative_physical_j_distance": 0.24651233426058825,
+      "relative_energy_matrix_distance": 0.12014448381415815,
+      "off_diagonal_energy_correlation": 0.9331534864590665
+    },
+    {
+      "method_a": "sJODE",
+      "method_b": "sgJODE",
+      "prediction_disagreement_mse": 65.69540221671566,
+      "relative_physical_j_distance": 0.0518918560172656,
+      "relative_energy_matrix_distance": 0.00466639644187217,
+      "off_diagonal_energy_correlation": 0.9968227982539376
+    },
+    {
+      "method_a": "sJODE",
+      "method_b": "gJODE",
+      "prediction_disagreement_mse": 32181.46707927894,
+      "relative_physical_j_distance": 1.043190280269833,
+      "relative_energy_matrix_distance": 0.2599084856144574,
+      "off_diagonal_energy_correlation": 0.5210610381804008
+    },
+    {
+      "method_a": "sgJODE",
+      "method_b": "gJODE",
+      "prediction_disagreement_mse": 33725.78381223753,
+      "relative_physical_j_distance": 1.0695162747158737,
+      "relative_energy_matrix_distance": 0.26206167923700663,
+      "off_diagonal_energy_correlation": 0.4928030394426634
+    }
+  ],
+  "interpretation": "descriptive single split and seed; independent held-out unit is one of three 2-second intervals from IOI_source02"
+}

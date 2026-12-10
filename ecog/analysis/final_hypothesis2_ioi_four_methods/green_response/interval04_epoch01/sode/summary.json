@@ -1,0 +1,39 @@
+{
+  "arm": "sode",
+  "channels": [
+    60,
+    125,
+    61,
+    128,
+    52,
+    62,
+    48,
+    30,
+    59,
+    53,
+    49,
+    50,
+    58,
+    94,
+    95,
+    47
+  ],
+  "split": "test",
+  "samples": 500,
+  "dt": 0.0040000000000000036,
+  "horizon_seconds": 0.20000000000000018,
+  "start_count": 18,
+  "start_stride_seconds": 0.1,
+  "integrator": "expm_midpoint",
+  "aggregate": "median",
+  "coordinate_distance_available": false,
+  "frozen_final_relative_frobenius_error": {
+    "median": 0.037913098204132606,
+    "mean": 0.046240195656346066,
+    "max": 0.1357655282818609
+  },
+  "input_sha256": {
+    "dynamics.npz": "662302bb393a4e1053be53cf78a4db4d881bc337704839d84259ef176d459d16",
+    "dynamics_metadata.json": "c897188143a68b41a4c039bd8da3d6e8ca10ed9a8d17b89365c9f2d705e5bcf2"
+  }
+}
