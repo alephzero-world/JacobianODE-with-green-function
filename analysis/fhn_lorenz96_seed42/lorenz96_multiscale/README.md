@@ -1,19 +1,28 @@
-# 다중 시간척도 Lorenz-96 12D
+# Multiscale Lorenz-96 (12D)
 
-Lorenz-96 우변에 변수별 속도 계수를 곱했다. 계수의 최대/최소 비율은 30이고, 훈련 궤적의 e-folding 자기상관 시간으로 측정한 비율은 19.55:1이다. 관측 간격은 0.001이며 270개 관측으로 180 step을 예측한다. 다섯 모델은 모두 seed 42, 무잡음 조건에서 약 60분 학습했다. [데이터와 매니페스트](dataset) · [다섯 실행의 데이터 대조](dataset_audit.json)
+The model multiplies each coordinate’s Lorenz-96 right-hand side by a fixed rate factor. Those factors span 30×. The e-folding times measured from training-set channel autocorrelation span 19.55×. The data use a 0.001 observation interval, with 270 observed samples and a 180-step target in each prediction window. All five models use the same clean split of 26 training, six validation and eight test trajectories, seed 42 and an approximately 60-minute training budget. [Data manifest](data/manifest.json) · [Benchmark data](data/lorenz96_multiscale_20x.npz)
 
-- [다섯 모델 원본](runs) · [TS-JODE 원본](runs/05_ts-jode_seed42) · [기본 평가 지표](metrics.csv)
-- [1–200 step Green CSV](green_all_steps/green_relative_error_all_steps.csv) · [SVG](green_all_steps/green_relative_error_all_steps.svg)
-- [주요 7개 시점의 상대오차, 절대오차, 끝 시점 제곱 Frobenius norm](green_metrics.csv)
+## Saved runs
 
-![다중 시간척도 Lorenz-96의 1–200 step Green 상대오차](green_all_steps/green_relative_error_all_steps.png)
+| Model | Configuration | Training record |
+| --- | --- | --- |
+| [JODE](JODE/) | [Config](JODE/config.json) | [History](JODE/history.csv) |
+| [sJODE](sJODE/) | [Config](sJODE/config.json) | [History](sJODE/history.csv) |
+| [gJODE](gJODE/) | [Config](gJODE/config.json) | [History](gJODE/history.csv) |
+| [TS-JODE](TS-JODE/) | [Config](TS-JODE/config.json) | [History](TS-JODE/history.csv) |
+| [SPIN Stage 1](SPIN-Stage1/) | [Config](SPIN-Stage1/config.json) | [History](SPIN-Stage1/history.csv) |
 
-같은 테스트 궤적 8개에서 각각 세 시작점을 뽑아 총 24개 지점을 사용했다. 인접 Jacobian을 선형 보간하고 RK4로 상태전이행렬을 계산했다. 같은 훈련 범위로 좌표를 정규화한 뒤 시작점별 Frobenius 상대오차를 평균했다. 그래프는 퍼센트, 이 폴더의 Green CSV는 비율을 저장한다. 전체 벤치 [통합 CSV](../green_all_horizons.csv)는 퍼센트 단위다.
+Every model folder includes the saved predictions, metrics, run configuration and training history. Selected weights are available for [TS-JODE](TS-JODE/best_params.npz). The other four run archives lack their weights. [TS-JODE original checksums](TS-JODE/SHA256SUMS)
 
-NumPy와 Matplotlib 환경에서 이 폴더를 기준으로 아래 명령으로 재현한다.
+The archived configs establish the RK4 (3/8 rule) and clipped AdamW settings for the JODE family and the Kvaerno3 and fixed-rate Adam settings for SPIN Stage 1. The historical run record states that sJODE and TS-JODE both used inverse final-layer initialization. The recorded anchor-quadrature labels differ across versions. An archived related runner computes the number of nodes from the observation-window length but logs a fixed count of 58. Exact deployed Python source has not been verified for these five multiscale runs, so use the saved predictions to replay the paper figures. [Original multiscale result archive](https://github.com/leDecadent/Applied-mathematics/tree/46e336f/analysis/fhn_lorenz96_seed42/lorenz96_multiscale)
 
-```bash
-python analyze_green_all_steps.py runs green_all_steps --ts-jode runs/05_ts-jode_seed42
+## Replaying the paper results
+
+From this directory, use NumPy, SciPy and Matplotlib to verify the saved metrics and all 200 Green horizons. The Green analysis integrates the reference-path Jacobians with RK4, transforms both responses to training-range coordinates and averages the Frobenius relative errors across 24 shared origins. [Paper results and figures](results/README.md)
+
+```sh
+python ../verify.py lorenz96_multiscale --green
+python analyze_green_all_steps.py . replay
 ```
 
-기존 네 모델 원본은 Vast 인스턴스 61677174에서, TS-JODE 원본은 64403152에서 회수했다. TS-JODE 예측과 최적 가중치의 SHA-256은 [원격 체크섬](runs/05_ts-jode_seed42/SHA256SUMS)과 일치한다. TS-JODE의 반사 DFT 시간 스케일은 훈련 궤적 26개에서만 추정했으며, `config.json`의 `scaling`에 12개 시간과 출력 행 배율을 보관했다.
+The standalone analysis writes a CSV with relative errors as fractions and a PNG and SVG with relative errors in percent.

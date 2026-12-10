@@ -1,0 +1,16 @@
+# Green JacobianODE on FHN with 5% observation noise
+
+The run came from the 60-minute FHN GPU comparison.
+
+- [Run configuration](config.json), [learning history](history.csv), and [test metrics](metrics.json)
+- [Best checkpoint](best_params.npz) and [saved test predictions](predictions.npz)
+- [Dataset and split manifest](../data/manifest.json)
+- [Original run archive](https://github.com/leDecadent/Applied-mathematics/tree/46e336f89d70397d3c9147cdbdb22b16fab77ae1/analysis/fhn_seed42_four_models/runs/noise05/gJODE)
+
+From this model folder, print the archived settings with the run launcher.
+
+```sh
+python run.py --plan
+```
+
+See the [GPU setup and training commands](../../shared/fhn/README.md) to check the training path or start a new run.

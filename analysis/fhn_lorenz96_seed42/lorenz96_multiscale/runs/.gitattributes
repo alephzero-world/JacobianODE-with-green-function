@@ -1,3 +1,0 @@
-*.json -text
-*.csv -text whitespace=cr-at-eol
-SHA256SUMS text eol=lf

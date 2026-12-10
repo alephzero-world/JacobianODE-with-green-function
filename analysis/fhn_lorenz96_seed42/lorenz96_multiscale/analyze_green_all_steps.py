@@ -13,10 +13,11 @@ import numpy as np
 
 
 RUNS = {
-    "JODE": "01_jode_seed42",
-    "sJODE": "02_sjode_seed42",
-    "gJODE": "03_gjode_seed42",
-    "SPIN Stage 1": "04_spin-ode_stage_1_seed42",
+    "JODE": "JODE",
+    "sJODE": "sJODE",
+    "gJODE": "gJODE",
+    "SPIN Stage 1": "SPIN-Stage1",
+    "TS-JODE": "TS-JODE",
 }
 MAX_HORIZON = 200
 
@@ -72,18 +73,9 @@ def calculate(folder):
     }
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("results", type=Path, help="Directory containing the four model result folders")
-    parser.add_argument("output", type=Path, help="Output directory for the CSV and plot")
-    parser.add_argument("--ts-jode", type=Path, help="Path to the completed TS-JODE run")
-    args = parser.parse_args()
-    args.output.mkdir(parents=True, exist_ok=True)
-
-    folders = {name: args.results / folder for name, folder in RUNS.items()}
-    if args.ts_jode is not None:
-        folders["TS-JODE"] = args.ts_jode
-
+def calculate_benchmark(benchmark_directory):
+    """Check the shared evaluation references before comparing all five runs."""
+    folders = {name: benchmark_directory / folder for name, folder in RUNS.items()}
     reference_data = None
     reference_arrays = None
     keys = ("windows_true", "rollout_true", "jacobian_states", "jacobian_true",
@@ -106,7 +98,17 @@ def main():
     origin_values = {item["origins"] for item in values.values()}
     if len(dt_values) != 1 or len(origin_values) != 1:
         raise ValueError("Models do not share the same dt and Green origins")
+    return values
 
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("benchmark", type=Path, help="Directory containing the five model folders")
+    parser.add_argument("output", type=Path, help="Output directory for the CSV and plot")
+    args = parser.parse_args()
+    values = calculate_benchmark(args.benchmark)
+    dt = next(iter(values.values()))["dt"]
+    args.output.mkdir(parents=True, exist_ok=True)
     csv_path = args.output / "green_relative_error_all_steps.csv"
     with csv_path.open("w", newline="", encoding="utf-8") as stream:
         fields = ["step", "time"]
@@ -115,7 +117,7 @@ def main():
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
         for k in range(MAX_HORIZON):
-            row = {"step": k + 1, "time": (k + 1) * next(iter(dt_values))}
+            row = {"step": k + 1, "time": (k + 1) * dt}
             for name, item in values.items():
                 row[f"{name}_relative_frobenius_error"] = item["relative_error"][k]
                 row[f"{name}_absolute_entry_error"] = item["absolute_entry_error"][k]

@@ -1,0 +1,6 @@
+*/config.json -text whitespace=cr-at-eol
+*/metrics.json -text whitespace=cr-at-eol
+*/green_metrics.json -text whitespace=cr-at-eol
+*/history.csv -text whitespace=cr-at-eol
+*/green_metrics.csv -text whitespace=cr-at-eol
+*/SHA256SUMS text eol=lf
