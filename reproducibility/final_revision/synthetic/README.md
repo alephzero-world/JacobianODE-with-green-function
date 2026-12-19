@@ -23,3 +23,15 @@ python reproducibility/final_revision/synthetic/replay_lorenz_reference.py --out
 ```
 
 The [recomputed output](results/lorenz_reference.csv) reproduces the reported step-200 reference discrepancies (0.664% for L96-U and 0.527% for L96-M). The leading model at steps 5, 10, 100 and 200 stays the same under both reference calculations in each benchmark. The final [Lorenz–96 horizon curves](figures/lorenz_horizons.pdf) are the supplied manuscript panel. The original [modal analyses and endpoint alignment data](../../synthetic/inputs/) remain the source of the other diagnostics.
+
+## Comparison with Eisen et al.
+
+The [comparison table](results/eisen_l96_comparison.csv) uses the 12-dimensional companion benchmark (Figure S2C, Tables 1, S1 and S2 of [Eisen et al., arXiv:2507.01946v2](https://arxiv.org/html/2507.01946v2#S4)). The original Figure 4 shows the 3D Lorenz and 64D Lorenz–96 systems. The published numbers are means and standard deviations across five initializations at 1%, 5% and 10% observation noise. Our clean 12D runs use one training seed, different shared simulated trajectories, a 343,184-parameter JODE MLP instead of approximately 6.857 million parameters, and A100 rather than H100 GPU training. The comparison is a reduced-scale reproduction of the local-estimation task under different settings, with no claim of matched-noise performance or full Figure 4 reproduction.
+
+The `forecast_mse` metric uses the 384 test windows and 10 forecast samples in physical coordinates. The Jacobian entry MSE and mean sample-wise Frobenius error are recomputed from all 9,600 test Jacobians. From the repository root:
+
+```sh
+python reproducibility/final_revision/synthetic/compare_eisen_l96.py --output replay/eisen_l96_comparison.csv
+```
+
+The new analysis recomputes metrics from saved GPU predictions and uses no additional training. The reported study settings and parameters are provided in the source paper. Lyapunov-spectrum comparisons and matched-noise experiments from Figure 4/S2C are outside the available archive.
