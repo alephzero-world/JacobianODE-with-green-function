@@ -1,0 +1,365 @@
+[
+  {
+    "step": 0,
+    "epoch": 0.0,
+    "elapsed_seconds": 0.0,
+    "val_clean_mse": null,
+    "learning_rate": 0.0001,
+    "file": "step_000000.npz",
+    "tags": [
+      "initial"
+    ]
+  },
+  {
+    "step": 2000,
+    "epoch": 100.0,
+    "elapsed_seconds": 150.47888235817663,
+    "val_clean_mse": 0.13378991256016184,
+    "learning_rate": 3.2824893232010834e-05,
+    "file": "step_002000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 4000,
+    "epoch": 200.0,
+    "elapsed_seconds": 291.83758992212825,
+    "val_clean_mse": 0.1293493581088863,
+    "learning_rate": 1.264929939942683e-05,
+    "file": "step_004000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 4100,
+    "epoch": 205.0,
+    "elapsed_seconds": 298.6406727510039,
+    "val_clean_mse": 0.12877274825881757,
+    "learning_rate": 1.2269446193437535e-05,
+    "file": "step_004100.npz",
+    "tags": [
+      "5min_before"
+    ]
+  },
+  {
+    "step": 4120,
+    "epoch": 206.0,
+    "elapsed_seconds": 300.02534895017743,
+    "val_clean_mse": 0.1287439667307636,
+    "learning_rate": 1.2190895924680242e-05,
+    "file": "step_004120.npz",
+    "tags": [
+      "5min_after"
+    ]
+  },
+  {
+    "step": 6000,
+    "epoch": 300.0,
+    "elapsed_seconds": 429.17936466122046,
+    "val_clean_mse": 0.1294767890740091,
+    "learning_rate": 8.573169430748578e-06,
+    "file": "step_006000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 8000,
+    "epoch": 400.0,
+    "elapsed_seconds": 570.7137206140906,
+    "val_clean_mse": 0.13019576955842455,
+    "learning_rate": 7.666260249989129e-06,
+    "file": "step_008000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 8420,
+    "epoch": 421.0,
+    "elapsed_seconds": 599.738594133174,
+    "val_clean_mse": 0.13096177612516063,
+    "learning_rate": 7.630748864109273e-06,
+    "file": "step_008420.npz",
+    "tags": [
+      "10min_before"
+    ]
+  },
+  {
+    "step": 8440,
+    "epoch": 422.0,
+    "elapsed_seconds": 601.1239615341183,
+    "val_clean_mse": 0.13063369163667343,
+    "learning_rate": 7.623525017011504e-06,
+    "file": "step_008440.npz",
+    "tags": [
+      "10min_after"
+    ]
+  },
+  {
+    "step": 10000,
+    "epoch": 500.0,
+    "elapsed_seconds": 715.3285165610723,
+    "val_clean_mse": 0.13138230303534212,
+    "learning_rate": 7.4678765387814585e-06,
+    "file": "step_010000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 12000,
+    "epoch": 600.0,
+    "elapsed_seconds": 859.8945488601457,
+    "val_clean_mse": 0.1316267454178884,
+    "learning_rate": 7.428743911169701e-06,
+    "file": "step_012000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 14000,
+    "epoch": 700.0,
+    "elapsed_seconds": 1000.3919484151993,
+    "val_clean_mse": 0.13242055326862573,
+    "learning_rate": 7.366706466226098e-06,
+    "file": "step_014000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 16000,
+    "epoch": 800.0,
+    "elapsed_seconds": 1137.634649449028,
+    "val_clean_mse": 0.13285787419920767,
+    "learning_rate": 7.362481595410511e-06,
+    "file": "step_016000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 16860,
+    "epoch": 843.0,
+    "elapsed_seconds": 1198.8623081580736,
+    "val_clean_mse": 0.13331313865416702,
+    "learning_rate": 7.355152536216222e-06,
+    "file": "step_016860.npz",
+    "tags": [
+      "20min_before"
+    ]
+  },
+  {
+    "step": 16880,
+    "epoch": 844.0,
+    "elapsed_seconds": 1200.3193664560094,
+    "val_clean_mse": 0.13334574481333716,
+    "learning_rate": 7.350311536036993e-06,
+    "file": "step_016880.npz",
+    "tags": [
+      "20min_after"
+    ]
+  },
+  {
+    "step": 18000,
+    "epoch": 900.0,
+    "elapsed_seconds": 1278.1915004700422,
+    "val_clean_mse": 0.13371429579647182,
+    "learning_rate": 7.383806434812514e-06,
+    "file": "step_018000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 20000,
+    "epoch": 1000.0,
+    "elapsed_seconds": 1417.1725939211901,
+    "val_clean_mse": 0.13448407446791305,
+    "learning_rate": 7.33186090789794e-06,
+    "file": "step_020000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 22000,
+    "epoch": 1100.0,
+    "elapsed_seconds": 1556.7427491091657,
+    "val_clean_mse": 0.13466528337055728,
+    "learning_rate": 7.2948246320037214e-06,
+    "file": "step_022000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 24000,
+    "epoch": 1200.0,
+    "elapsed_seconds": 1697.2928575500846,
+    "val_clean_mse": 0.13526610824481372,
+    "learning_rate": 7.314642827558484e-06,
+    "file": "step_024000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 26000,
+    "epoch": 1300.0,
+    "elapsed_seconds": 1836.6783470360097,
+    "val_clean_mse": 0.13562693888727173,
+    "learning_rate": 7.298653552077292e-06,
+    "file": "step_026000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 28000,
+    "epoch": 1400.0,
+    "elapsed_seconds": 1978.6306908382103,
+    "val_clean_mse": 0.13620150246168372,
+    "learning_rate": 7.331037348461515e-06,
+    "file": "step_028000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 30000,
+    "epoch": 1500.0,
+    "elapsed_seconds": 2118.7497007281054,
+    "val_clean_mse": 0.13644400150046754,
+    "learning_rate": 7.357534434924764e-06,
+    "file": "step_030000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 32000,
+    "epoch": 1600.0,
+    "elapsed_seconds": 2258.8020465001464,
+    "val_clean_mse": 0.13725288027950838,
+    "learning_rate": 7.332600751996651e-06,
+    "file": "step_032000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 34000,
+    "epoch": 1700.0,
+    "elapsed_seconds": 2399.190029726131,
+    "val_clean_mse": 0.1378951465656986,
+    "learning_rate": 7.275635947201767e-06,
+    "file": "step_034000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 36000,
+    "epoch": 1800.0,
+    "elapsed_seconds": 2539.718836545013,
+    "val_clean_mse": 0.13819577866041863,
+    "learning_rate": 7.315207030667151e-06,
+    "file": "step_036000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 38000,
+    "epoch": 1900.0,
+    "elapsed_seconds": 2677.883116264129,
+    "val_clean_mse": 0.13843191220256745,
+    "learning_rate": 7.339032057320522e-06,
+    "file": "step_038000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 40000,
+    "epoch": 2000.0,
+    "elapsed_seconds": 2816.718771991087,
+    "val_clean_mse": 0.13856395599818588,
+    "learning_rate": 7.286092633909026e-06,
+    "file": "step_040000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 42000,
+    "epoch": 2100.0,
+    "elapsed_seconds": 2954.703563090181,
+    "val_clean_mse": 0.13928492995279812,
+    "learning_rate": 7.3210727011817555e-06,
+    "file": "step_042000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 44000,
+    "epoch": 2200.0,
+    "elapsed_seconds": 3091.6515158480033,
+    "val_clean_mse": 0.1394434400644255,
+    "learning_rate": 7.330119660973982e-06,
+    "file": "step_044000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 46000,
+    "epoch": 2300.0,
+    "elapsed_seconds": 3228.5522662051953,
+    "val_clean_mse": 0.1400892810187771,
+    "learning_rate": 7.2956369525584195e-06,
+    "file": "step_046000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 48000,
+    "epoch": 2400.0,
+    "elapsed_seconds": 3368.2461473110598,
+    "val_clean_mse": 0.14087724384195638,
+    "learning_rate": 7.297311093339942e-06,
+    "file": "step_048000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 50000,
+    "epoch": 2500.0,
+    "elapsed_seconds": 3505.860826339107,
+    "val_clean_mse": 0.14076047768858177,
+    "learning_rate": 7.2580698328372995e-06,
+    "file": "step_050000.npz",
+    "tags": [
+      "periodic"
+    ]
+  },
+  {
+    "step": 51362,
+    "epoch": 2568.1,
+    "elapsed_seconds": 3600.06069719512,
+    "val_clean_mse": 0.1412236484477581,
+    "learning_rate": 7.2948972911989e-06,
+    "file": "step_051362.npz",
+    "tags": [
+      "final"
+    ]
+  }
+]

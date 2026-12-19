@@ -34,4 +34,4 @@ The `forecast_mse` metric uses the 384 test windows and 10 forecast samples in p
 python reproducibility/final_revision/synthetic/compare_eisen_l96.py --output replay/eisen_l96_comparison.csv
 ```
 
-The new analysis recomputes metrics from saved GPU predictions and uses no additional training. The reported study settings and parameters are provided in the source paper. Lyapunov-spectrum comparisons and matched-noise experiments from Figure 4/S2C are outside the available archive.
+The comparison above uses the archived clean fits. An additional [5% observation-noise JODE run](../../../analysis/fhn_lorenz96_seed42/lorenz96_standard/JODE-5pct/) now provides one matched-noise-level comparison and a Green horizon analysis. The smaller model, simulated data and evaluation protocol differ from the published study. Full Figure 4 and Lyapunov-spectrum reproductions remain outside the archive.

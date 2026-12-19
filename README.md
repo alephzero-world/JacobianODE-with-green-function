@@ -13,7 +13,7 @@ The completed synthetic runs can be evaluated on CPU from saved predictions, inc
 | FHN, clean | [Dataset and five models](analysis/fhn_lorenz96_seed42/fhn_noise00/) · [Paper tables and figures](analysis/fhn_lorenz96_seed42/fhn_noise00/results/) |
 | FHN, clean 20-minute repetitions | [Three models, five seeds each](analysis/fhn_clean_20min_repeats/) · [Paired row intervention results](reproducibility/final_revision/synthetic/results/) |
 | FHN, 5% observation noise | [Dataset and five models](analysis/fhn_lorenz96_seed42/fhn_noise05/) · [Paper tables and figures](analysis/fhn_lorenz96_seed42/fhn_noise05/results/) |
-| Standard 12D Lorenz-96 | [Dataset and five models](analysis/fhn_lorenz96_seed42/lorenz96_standard/) · [Paper tables and figures](analysis/fhn_lorenz96_seed42/lorenz96_standard/results/) |
+| Standard 12D Lorenz-96 | [Dataset and five models](analysis/fhn_lorenz96_seed42/lorenz96_standard/) · [Additional 5% JODE fit](analysis/fhn_lorenz96_seed42/lorenz96_standard/JODE-5pct/) · [Paper tables and figures](analysis/fhn_lorenz96_seed42/lorenz96_standard/results/) |
 | 12D Lorenz-96 with measured 19.55× timescale separation | [Dataset and five models](analysis/fhn_lorenz96_seed42/lorenz96_multiscale/) · [Paper tables and figures](analysis/fhn_lorenz96_seed42/lorenz96_multiscale/results/) |
 | Macaque ECoG | [NREM-like/REM-like results, IOI studies, code and inputs](ecog/README.md) |
 

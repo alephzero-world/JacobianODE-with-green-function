@@ -1,0 +1,13 @@
+                          forecast MSE  Jacobian MSE  mean Frobenius
+Existing clean JODE       .00173359     .00468856     .780838
+New 5% JODE, noisy input  0.12959163 0.05318883 2.7138209
+New 5% JODE, clean input  0.019133115 0.05318883 2.7138209
+Eisen 5% mean +/- SD      .014 +/- .001  .053 +/- .006  2.7 +/- .2
+Published and local test protocols may differ.
+step   1: 0%=0.580621%  5%=1.75%
+step   5: 0%=2.48699%  5%=7.52796%
+step  10: 0%=3.81614%  5%=12.0803%
+step  50: 0%=6.89236%  5%=29.9093%
+step 100: 0%=11.9835%  5%=44.7277%
+step 200: 0%=19.9039%  5%=44.3511%
+Validated archived 0% curve over all 200 horizons.

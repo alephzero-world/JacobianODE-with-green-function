@@ -16,6 +16,10 @@ Each model folder contains saved metrics and test predictions. TS-JODE also incl
 
 The JODE family uses RK4 (3/8 rule) with clipped AdamW and a physical-coordinate forecast and loop loss. SPIN Stage 1 uses adaptive Kvaerno3 and fixed-rate Adam. The run configs give the model-specific validation criteria and numerical settings. TS-JODE applied inverse final-layer initialization; archived sJODE did not.
 
+## Additional 5% noise run
+
+The [5% JODE run](JODE-5pct/) includes the selected checkpoint, predictions, training code, package versions and a Green-error comparison against the clean JODE fit.
+
 ## Replaying the paper results
 
 Run the following command from this directory with NumPy, SciPy and Matplotlib installed. It checks saved predictions and the 200 Green horizons. GPU training is separate. [Paper results and figures](results/README.md) · [Training-source provenance](source/README.md)
