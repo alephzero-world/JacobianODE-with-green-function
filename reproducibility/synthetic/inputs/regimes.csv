@@ -1,0 +1,9 @@
+cohort,regime,total,eligible,visits,eligible_visits
+original,gradual,48,45,10,7
+original,rapid,48,13,34,0
+original,transition,48,9,39,0
+original,fold,48,0,48,0
+unused,gradual,48,46,10,8
+unused,rapid,48,16,31,0
+unused,transition,48,7,41,0
+unused,fold,48,0,48,0

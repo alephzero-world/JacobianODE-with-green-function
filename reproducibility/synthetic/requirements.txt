@@ -1,0 +1,4 @@
+# CPU analysis and plotting environment used with Python 3.12.16.
+numpy==2.3.5
+scipy==1.18.1
+matplotlib==3.11.2

@@ -1,0 +1,9 @@
+Python 3.12.16 NumPy 2.3.5 SciPy 1.18.1 Matplotlib 3.11.2
+195 pinned benchmark files matched SHA-256 inventory
+Archive curves, checkpoint records and 140 key horizons matched
+Phase portrait initial state and duration matched the clean test archive.
+fhn_noise00 noise SD 0.0
+fhn_noise05 noise SD 0.05949864396583256
+ACF values reproduced [121  76  36  11  12  23  55 116 153 183 215 181]
+L96-M identity baseline at 100 and 200 steps (%): [105.65343585 102.74073943]
+All 35 endpoint rows matched. Origin-wise norm and cosine identity passed.

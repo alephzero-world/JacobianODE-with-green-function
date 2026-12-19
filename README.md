@@ -1,6 +1,12 @@
-# JacobianODE and finite-time response
+# Learning Multiscale Dynamics with JacobianODEs
 
-This branch collects the GPU benchmarks and macaque ECoG analyses for the first manuscript draft. The experiments compare trajectory prediction, instantaneous Jacobian recovery where a reference is available, and finite-time perturbation response.
+Output Scaling and Finite-Time Green Responses — MAS560, KAIST
+
+This repository collects the GPU benchmarks and macaque ECoG analyses used in the manuscript. The experiments compare trajectory prediction, instantaneous Jacobian recovery where a reference is available, and finite-time perturbation response.
+
+**Start here:** [Reproducibility guide](reproducibility/README.md) · [Synthetic analysis and figure regeneration](reproducibility/synthetic/README.md) · [Checkpoint inventory](reproducibility/synthetic/inputs/checkpoints.csv) · [ECoG data and analysis](ecog/README.md)
+
+The completed synthetic runs can be evaluated on CPU from saved predictions, including the full-matrix Green errors and the additional fast–slow diagnostics. GPU retraining is documented separately. Some historical Lorenz–96 weights and ECoG source artifacts are unavailable in this repository; the reproducibility guide records the available files and access requirements.
 
 | Study | Results and verification |
 |---|---|

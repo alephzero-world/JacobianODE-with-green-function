@@ -1,0 +1,5 @@
+JODE verified. Complex pairs [('fast', 14), ('slow', 16)]
+sJODE verified. Complex pairs [('fast', 14), ('slow', 16)]
+gJODE verified. Complex pairs [('fast', 14), ('slow', 16)]
+SPIN verified. Complex pairs [('fast', 14), ('slow', 16)]
+TS-JODE verified. Complex pairs [('fast', 14), ('slow', 16)]

@@ -1,0 +1,5 @@
+# Preserve the byte-identical archives used by the SHA-256 replay.
+analysis/fhn_lorenz96_seed42/basic_metrics.csv -text
+analysis/fhn_lorenz96_seed42/green_all_horizons.csv -text
+analysis/fhn_lorenz96_seed42/green_key_horizons.csv -text
+reproducibility/synthetic/inputs/** -text

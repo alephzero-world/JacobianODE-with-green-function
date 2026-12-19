@@ -8,7 +8,9 @@
 
 The sleep-stage comparison uses four intervals per condition and seed 42. The stage labels are provisional ECoG spectral classifications. The Green analysis estimates 0.2-second response energies from physical-channel Jacobians using unit channel perturbations, midpoint matrix exponentials and a 0.1-second origin stride. The stage summary has higher off-diagonal spread and effective channel counts in NREM-like intervals for all four methods. The direction of the total-energy difference depends on the method. These are descriptive model-derived responses.
 
-IOI uses one grouped split and three independent 2-second test intervals, which include the twelve half-second windows. The separate TS-JODE run used a wider network and different training settings.
+IOI uses one grouped split and three nonoverlapping 2-second test segments from a single held-out source interval, which include the twelve half-second windows. The separate TS-JODE run used a wider network and different training settings.
+
+See the [ECoG reproducibility instructions](../reproducibility/README.md#ecog) for the available artifacts, dependency setup and input requirements. ECoG has no measured ground-truth Jacobian or perturbation response in these experiments.
 
 ## Source and inputs
 
