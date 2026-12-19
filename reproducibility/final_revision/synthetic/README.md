@@ -26,12 +26,12 @@ The [recomputed output](results/lorenz_reference.csv) reproduces the reported st
 
 ## Comparison with Eisen et al.
 
-The [comparison table](results/eisen_l96_comparison.csv) uses the 12-dimensional companion benchmark (Figure S2C, Tables 1, S1 and S2 of [Eisen et al., arXiv:2507.01946v2](https://arxiv.org/html/2507.01946v2#S4)). The original Figure 4 shows the 3D Lorenz and 64D Lorenz–96 systems. The published numbers are means and standard deviations across five initializations at 1%, 5% and 10% observation noise. Our clean 12D runs use one training seed, different shared simulated trajectories, a 343,184-parameter JODE MLP instead of approximately 6.857 million parameters, and A100 rather than H100 GPU training. The comparison is a reduced-scale reproduction of the local-estimation task under different settings, with no claim of matched-noise performance or full Figure 4 reproduction.
+The [comparison table](results/eisen_l96_comparison.csv) uses the 12-dimensional companion benchmark (Figure S2C, Tables 1, S1 and S2 of [Eisen et al., arXiv:2507.01946v2](https://arxiv.org/html/2507.01946v2#S4)). The original Figure 4 shows the 3D Lorenz and 64D Lorenz–96 systems. The published numbers are means and standard deviations across five initializations at 1%, 5% and 10% observation noise. Our clean 12D runs use one training seed, different shared simulated trajectories, a 343,184-parameter JODE MLP instead of approximately 6.857 million parameters, and A100 rather than H100 GPU training. The comparison includes our additional 5% fit and is a reduced-scale comparison under different settings, without a claim of full Figure 4 reproduction.
 
-The `forecast_mse` metric uses the 384 test windows and 10 forecast samples in physical coordinates. The Jacobian entry MSE and mean sample-wise Frobenius error are recomputed from all 9,600 test Jacobians. From the repository root:
+The `forecast_mse` metric uses 384 test windows and 10 forecast samples in physical coordinates. For the 5% fit it uses clean input histories and clean targets; the original paper’s corresponding input and target conventions are not established. The Jacobian entry MSE and mean sample-wise Frobenius error are recomputed from all 9,600 test Jacobians. From the repository root:
 
 ```sh
 python reproducibility/final_revision/synthetic/compare_eisen_l96.py --output replay/eisen_l96_comparison.csv
 ```
 
-The comparison above uses the archived clean fits. An additional [5% observation-noise JODE run](../../../analysis/fhn_lorenz96_seed42/lorenz96_standard/JODE-5pct/) now provides one matched-noise-level comparison and a Green horizon analysis. The smaller model, simulated data and evaluation protocol differ from the published study. Full Figure 4 and Lyapunov-spectrum reproductions remain outside the archive.
+The [5% observation-noise JODE run](../../../analysis/fhn_lorenz96_seed42/lorenz96_standard/JODE-5pct/) now provides one matched-noise-level comparison and a Green horizon analysis. The smaller model, simulated data and evaluation protocol differ from the published study. Full Figure 4 and Lyapunov-spectrum reproductions remain outside the archive.

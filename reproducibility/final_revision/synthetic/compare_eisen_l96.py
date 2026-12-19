@@ -1,8 +1,8 @@
-"""Compare the saved clean 12D Lorenz-96 fits with published JODE metrics.
+"""Compare the saved 12D Lorenz-96 fits with published JODE metrics.
 
 The literature values are transcribed from Eisen et al., arXiv:2507.01946v2,
 Table 1 and Tables S1/S2 (the 12D companion to Figure 4, Figure S2C).
-The archived runs use 0% observation noise and are a reduced-model adaptation.
+The additional 5% run is evaluated on clean forecast histories; published evaluation conventions may differ.
 """
 import argparse
 import csv
@@ -38,6 +38,20 @@ def compare():
                    jacobian_entry_mse=float(np.mean(e_jac**2)), jacobian_entry_mse_sd='',
                    jacobian_mean_frobenius=float(np.mean(np.linalg.norm(e_jac, axis=(-2,-1)))),
                    jacobian_mean_frobenius_sd='')
+
+
+    folder = BENCHMARK / 'JODE-5pct' / 'results'
+    config = json.loads((folder / 'config.json').read_text())
+    with np.load(folder / 'predictions.npz', allow_pickle=False) as a:
+        e_state = a['windows_pred_clean_input'][:, 15:, :] - a['windows_true'][:, 15:, :]
+        e_jac = a['jacobian_pred'] - a['jacobian_true']
+    if e_state.shape != (384, 10, 12) or e_jac.shape != (9600, 12, 12):
+        raise ValueError('Unexpected 5% test layout')
+    yield dict(study='This study', model='JODE', noise_percent=config['noise_percent'], fits=1,
+               parameters=config['parameters'], forecast_mse=float(np.mean(e_state**2)), forecast_mse_sd='',
+               jacobian_entry_mse=float(np.mean(e_jac**2)), jacobian_entry_mse_sd='',
+               jacobian_mean_frobenius=float(np.mean(np.linalg.norm(e_jac, axis=(-2,-1)))),
+               jacobian_mean_frobenius_sd='')
 
 
 def main():
