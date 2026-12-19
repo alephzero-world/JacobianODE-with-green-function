@@ -1,0 +1,13 @@
+model,lag_ms,diagonal_gain_percent,full_gain_percent,source
+JODE,4,-0.230,-0.959,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+JODE,8,-0.274,-1.073,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+JODE,16,-0.476,-1.398,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sJODE,4,-0.004,-0.007,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sJODE,8,-0.003,-0.006,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sJODE,16,-0.005,0.026,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+g-JODE,4,-0.221,-0.927,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+g-JODE,8,-0.264,-1.045,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+g-JODE,16,-0.471,-1.684,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sgJODE,4,-0.004,-0.008,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sgJODE,8,-0.003,-0.010,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action
+sgJODE,16,-0.005,0.019,ECoG_manuscript_revision_Overleaf.zip; sections_6_7.tex; tab:sleep-jacobian-action

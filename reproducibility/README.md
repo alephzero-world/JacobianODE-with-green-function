@@ -1,6 +1,6 @@
 # Reproducibility guide
 
-This page records the implementation links, run settings, checkpoints, package versions, archive identities and evaluation commands behind the first-draft manuscript. The scientific methods and results remain in the paper. When new experiments are added, record their configurations and outputs alongside the historical runs.
+This page records the implementation links, run settings, checkpoints, package versions, archive identities and evaluation commands behind the original benchmark fits. For the final revision, see the [new diagnostics and reproduction instructions](final_revision/README.md), including the 15 clean FHN repeat checkpoints and held-out sleep Jacobian-action comparison. The two study designs use different checkpoint-selection rules and are documented separately.
 
 ## 1. Locate the results
 

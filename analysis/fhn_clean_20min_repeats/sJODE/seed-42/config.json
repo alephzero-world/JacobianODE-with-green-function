@@ -1,0 +1,52 @@
+{
+  "method": "Scaled JacobianODE",
+  "seed": 42,
+  "widths": [
+    512,
+    512
+  ],
+  "parameters": 266244,
+  "data_file": "fhn_noise_00.npz",
+  "data_sha256": "4051f680e5fd82f5552f8c1c20ebad3773992f768717e157326bf328dbaca7e2",
+  "noise_percent": 0,
+  "dtype": "float64",
+  "device": "cuda:0",
+  "gpu": [
+    "NVIDIA A100-PCIE-40GB, 40960 MiB, 595.91.07"
+  ],
+  "backend": "JAX",
+  "solver": "RK4 3/8 x8",
+  "path_quadrature": "Gauss-Legendre 16 anchor / 24 line",
+  "loss": "range-normalized future-state MSE + 0.01 physical loop MSE",
+  "optimizer": "clipped AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 1.0,
+  "batch_size": 16,
+  "max_updates": 78000,
+  "max_epochs": 1000,
+  "validation_frequency": "end_of_epoch",
+  "plateau_start_epoch": 10,
+  "plateau_patience": 50,
+  "plateau_min_relative_improvement": 0.001,
+  "plateau_monitor": "mean validation clean-state MSE",
+  "plateau_reference": "best qualifying validation MSE since plateau_start_epoch",
+  "teacher_forcing_decay_updates": 720,
+  "scaling": {
+    "minimum": [
+      -2.0290610416520325,
+      -0.7187931905801583
+    ],
+    "range": [
+      4.025618502457755,
+      1.5064899727102494
+    ]
+  },
+  "arm": "scaled_jacobianode",
+  "jacobian_scaling": "output_only",
+  "coordinate_scaled": false,
+  "max_minutes": 20.0,
+  "checkpoint_every_epochs": 5,
+  "fixed_time_budget": true,
+  "plateau_stops_training": false
+}

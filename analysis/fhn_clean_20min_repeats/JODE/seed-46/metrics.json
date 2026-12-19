@@ -1,0 +1,41 @@
+{
+  "window_free_mse": 0.004439542034124014,
+  "state_mse_by_coordinate": [
+    0.008786289324975471,
+    9.279474327256365e-05
+  ],
+  "jacobian_relative_frobenius_error": 0.6015401981879851,
+  "jacobian_mean_frobenius_error": 119.75069990253782,
+  "jacobian_mse_by_entry": [
+    [
+      12979.845595602605,
+      3599.710964686117
+    ],
+    [
+      1.0132351834607796,
+      0.5734666764045885
+    ]
+  ],
+  "vector_field_anchor_mse": 27.737156362718267,
+  "rollout_free_mse": 0.3589042786900144,
+  "rollout_status": "finite",
+  "best_step": 11466,
+  "best_validation_clean_mse": 0.00408132245433895,
+  "optimizer_updates": 11784,
+  "stop_reason": "time_limit",
+  "plateau_patience": 50,
+  "plateau_reached": false,
+  "fixed_time_budget": true,
+  "train_seconds": 1200.3855579090305,
+  "first_update_seconds": 5.682833283208311,
+  "steady_updates_per_second": 9.862704551620073,
+  "training_gpu_memory_bytes": {
+    "bytes_in_use": 10894848,
+    "peak_bytes_in_use": 4698792960,
+    "bytes_reserved": 0,
+    "peak_bytes_reserved": 0
+  },
+  "gpu": [
+    "NVIDIA A100-PCIE-40GB, 40960 MiB, 595.91.07"
+  ]
+}

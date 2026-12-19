@@ -1,5 +1,7 @@
 # Macaque ECoG experiments
 
+For the final manuscript revision, see [held-out sleep Jacobian-action and response sensitivity diagnostics](../reproducibility/final_revision/ecog/README.md). The new action comparison found little improvement relative to zero action, so the Green summaries are descriptive model-implied responses.
+
 | Study | Saved results |
 |---|---|
 | NREM-like and REM-like comparison | [Four-method report](analysis/final_hypothesis1_h1_four_methods/README.md) · [Predictive metrics by interval](analysis/final_hypothesis1_h1_four_methods/predictive_performance.csv) · [Green summary](analysis/final_hypothesis1_h1_four_methods/green_stage_summary.csv) · [Stage figures](analysis/final_hypothesis1_h1_four_methods/stage_comparison) · [Circos figures](analysis/final_hypothesis1_h1_four_methods/circos_v07) |
